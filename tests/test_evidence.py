@@ -113,6 +113,7 @@ def test_injection_flagged_but_quoted(ds):
     set_remark(ds, "100005", "100009", date(2026, 7, 1), text)
     _, ev = build(ds)
     assert ev.items["100005"].reasons[2].remark == text
+    assert ev.items["100005"].reasons[2].quality == "suspicious"
     assert evidence.POSSIBLE_INSTRUCTION in kinds(ev.items["100005"].flags)
 
 

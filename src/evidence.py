@@ -143,10 +143,13 @@ def build_evidence(ds, cmp: ProductComparison) -> Evidence:
             moved = direction(unit(before) if before else None, unit(row))
             # A price that did not move needs no reason, so its remark is never flagged.
             kinds = qualities(row.remark, moved, row.currency) if moved != "same" else []
+            quality = quality_of(kinds) if moved != "same" else "no_change"
+            if looks_like_instruction(row.remark):
+                quality = "suspicious"
             counter += 1
             reason = Reason(f"E{counter}", item.material, row.vendor, vendors[row.vendor].name, row.effective,
                             before.price if before else None, row.price, row.currency, moved, row.remark,
-                            quality_of(kinds) if moved != "same" else "no_change", row.source)
+                            quality, row.source)
             found.reasons.append(reason)
             if reason.quality == "usable":
                 usable_vendors.add(row.vendor)

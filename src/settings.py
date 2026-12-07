@@ -1,5 +1,6 @@
 import json
 import os
+import sys
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -74,3 +75,9 @@ def masked(key: str) -> str:
 def is_configured(s: Settings) -> bool:
     has_data = s.use_sample or (s.export_dir and s.company_dir)
     return bool(s.llm_api_key and has_data)
+
+
+def resource(*parts: str) -> Path:
+    """A file shipped with the program, from source or from the installed bundle."""
+    base = Path(getattr(sys, "_MEIPASS", ROOT))
+    return base.joinpath(*parts)
