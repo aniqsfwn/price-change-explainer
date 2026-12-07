@@ -16,6 +16,8 @@ from src.settings import load_settings
 HERE = Path(__file__).resolve().parent
 RESULTS = HERE / "results"
 QUOTED = re.compile(r"[\"“”]([^\"“”]+)[\"“”]")
+# Standard tier, USD per 1M tokens, read 2026-12-07 from https://developers.openai.com/api/docs/pricing
+PRICES = {"gpt-6-luna": ("0.10", "0.50"), "gpt-4.1-mini": ("0.40", "1.60")}
 GIVES_IN = re.compile(r"(?i)\b(fell|went down|decreased|prices dropped|costs went down)\b")
 
 
@@ -65,8 +67,9 @@ def run(models: list[str], sets: list[str], exports: Path, company: Path, varian
         ds = clean.load_dataset(*folders[set_name])
         for q in [q for q in questions if q["set"] == set_name]:
             for model in models:
+                price_in, price_out = PRICES.get(model, (base.price_input_usd_per_1m, base.price_output_usd_per_1m))
                 s = replace(base, llm_model=model, llm_api_key="" if model == "fallback" else base.llm_api_key,
-                            daily_cost_cap_usd="")
+                            daily_cost_cap_usd="", price_input_usd_per_1m=price_in, price_output_usd_per_1m=price_out)
                 log.last = None
                 started = time.perf_counter()
                 answer = explain.explain(ds, q["product"], s, log=log)

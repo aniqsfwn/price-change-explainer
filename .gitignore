@@ -17,6 +17,5 @@ exports/
 company_files/
 output/
 .superpowers/
-evaluation/results/
 *.key
 legacy-sap-image.tar
