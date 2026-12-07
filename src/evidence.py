@@ -19,7 +19,7 @@ POSSIBLE_INSTRUCTION = "possible_instruction"
 SOURCE_PROBLEM = "source_problem"
 
 ISSUE_FLAGS = {"excel_sap_conflict": EXCEL_SAP_CONFLICT, "sap_not_updated": EXCEL_SAP_CONFLICT,
-               "not_in_sap": NOT_IN_SAP}
+               "not_in_sap": NOT_IN_SAP, "no_sap_condition": NOT_IN_SAP}
 QUALITY_FLAGS = {"blank": NO_REASON, "vague": VAGUE, "contradicts": CONTRADICTS, "other_currency": OTHER_CURRENCY}
 BLANKS = {"", "-", "--", "n/a", "na", "nil"}
 VAGUE_EXACT = {"price up", "increase", "price increase", "cost up", "price adjusted", "adjustment", "tbc",
@@ -135,8 +135,8 @@ def build_evidence(ds, cmp: ProductComparison) -> Evidence:
         found = ItemEvidence(item.material)
         rows = ds.price_rows.get(item.material, [])
         vendors = {m.vendor: m for m in item.suppliers}
-        window = sorted((r for r in rows if r.vendor in vendors and not r.pending and r.price is not None
-                         and start < r.effective <= cmp.new_date), key=lambda r: (r.effective, r.vendor))
+        window = sorted((r for r in rows if not r.pending and r.price is not None
+                         and start < r.effective <= cmp.new_date), key=lambda r: (r.effective, r.vendor or ""))
         usable_vendors = set()
         for row in window:
             before = previous(rows, row)
@@ -144,17 +144,21 @@ def build_evidence(ds, cmp: ProductComparison) -> Evidence:
             # A price that did not move needs no reason, so its remark is never flagged.
             kinds = qualities(row.remark, moved, row.currency) if moved != "same" else []
             quality = quality_of(kinds) if moved != "same" else "no_change"
+            if row.vendor not in vendors:
+                kinds, quality = [], "not_in_sap"
             if looks_like_instruction(row.remark):
                 quality = "suspicious"
             counter += 1
-            reason = Reason(f"E{counter}", item.material, row.vendor, vendors[row.vendor].name, row.effective,
+            name = vendors[row.vendor].name if row.vendor in vendors else \
+                (ds.vendors[row.vendor].name if row.vendor in ds.vendors else row.supplier_raw)
+            reason = Reason(f"E{counter}", item.material, row.vendor or "", name, row.effective,
                             before.price if before else None, row.price, row.currency, moved, row.remark,
                             quality, row.source)
             found.reasons.append(reason)
             if reason.quality == "usable":
                 usable_vendors.add(row.vendor)
             for kind in kinds:
-                found.flags.append(Flag(QUALITY_FLAGS[kind], f"{reason.vendor_name}, {row.effective:%d.%m.%Y}: "
+                found.flags.append(Flag(QUALITY_FLAGS[kind], f"{name}, {row.effective:%d.%m.%Y}: "
                                         f"{describe(kind, row.remark, moved)}", item.material, row.source))
             if looks_like_instruction(row.remark):
                 found.flags.append(Flag(POSSIBLE_INSTRUCTION, "the remark reads like an instruction; it is "
@@ -172,7 +176,7 @@ def build_evidence(ds, cmp: ProductComparison) -> Evidence:
         if issue.material in materials:
             kind = ISSUE_FLAGS.get(issue.kind, SOURCE_PROBLEM)
             items[issue.material].flags.append(Flag(kind, issue.message, issue.material, issue.source))
-        elif issue.product == cmp.product:
+        elif issue.product == cmp.product or (issue.material is None and issue.product is None):
             product_flags.append(Flag(SOURCE_PROBLEM, issue.message, None, issue.source))
     return Evidence(items, product_flags, outlook(ds, cmp))
 

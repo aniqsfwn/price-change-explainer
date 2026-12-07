@@ -29,7 +29,8 @@ def run_explain(args) -> None:
         return
     reasons = {r.id: r for item in answer.evidence.items.values() for r in item.reasons}
     cmp = answer.comparison
-    print(f"{cmp.product} {cmp.name}: {cmp.old_total} -> {cmp.new_total} MYR ({cmp.change:+}) written by {answer.written_by}")
+    change = f"{cmp.change:+}" if cmp.change is not None else "no FY2025 costing found"
+    print(f"{cmp.product} {cmp.name}: {cmp.old_total} -> {cmp.new_total} MYR ({change}) written by {answer.written_by}")
     for theme in answer.themes:
         print(f"\n[{theme.theme}] {theme.summary}")
         for rid in theme.evidence:

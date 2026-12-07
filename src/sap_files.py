@@ -63,8 +63,8 @@ def check_count(name: str, fields: list[str], counted: int, what: str, issues: l
 def check_group(name: str, fields: list[str], group: list[dict], issues: list[Issue]) -> None:
     money = [f for f in fields[1:] if "," in f]
     if money and group and "Value" in group[0]:
-        stated = parse_number(money[0])
-        counted = sum(parse_number(r["Value"]) for r in group)
+        stated = parse_number(money[0], german=True)
+        counted = sum(parse_number(r["Value"], german=True) or 0 for r in group)
         if stated != counted:
             issues.append(Issue("count_mismatch", f"{name}: subtotal {stated} differs from line sum {counted}"))
     else:
@@ -106,9 +106,13 @@ def load_rates(folder: Path, issues: list[Issue]) -> list[Rate]:
         if r.get("KURST") != "M" or r.get("TCURR") != "MYR":
             continue
         # SAP stores GDATU as 99999999 minus the date.
-        valid = parse_date(str(99999999 - int(r["GDATU"])))
+        gdatu, rate = r.get("GDATU", ""), parse_number(r.get("UKURS"))
+        valid = parse_date(str(99999999 - int(gdatu))) if gdatu.strip().isdigit() else None
+        if valid is None or not rate:
+            issues.append(Issue("bad_row", f"{TCURR_FILE}: rate line for {r.get('FCURR')} could not be read; skipped"))
+            continue
         factor = parse_number(r.get("FFACT") or "1") or Decimal(1)
-        rates.append(Rate(r["FCURR"], valid, parse_number(r["UKURS"]) / factor))
+        rates.append(Rate(r["FCURR"], valid, rate / factor))
     return rates
 
 
@@ -116,7 +120,7 @@ def load_bom(folder: Path, issues: list[Issue]) -> dict[str, list[BomLine]]:
     bom: dict[str, list[BomLine]] = {}
     for r in read_report(folder, BOM_FILE, issues)[1]:
         line = BomLine(code(r["Product"]), r["Product description"], r["Item"], code(r["Component"]),
-                       r["Component description"], parse_number(r["Qty"]), r["UoM"])
+                       r["Component description"], parse_number(r["Qty"], german=True), r["UoM"])
         bom.setdefault(line.product, []).append(line)
     return bom
 
@@ -126,12 +130,17 @@ def load_costed(folder: Path, issues: list[Issue]) -> dict[str, CostedBom]:
     found = next((m.group(1) for line in banner if (m := COSTING_DATE.search(line))), None)
     costing_date = parse_date(found) if found else None
     if rows and costing_date is None:
-        issues.append(Issue("layout_unknown", f"{COSTED_FILE}: costing date not found in the header"))
+        issues.append(Issue("layout_unknown", f"{COSTED_FILE}: costing date not found in the header, so no "
+                                              "product can be compared"))
+        return {}
     costed: dict[str, CostedBom] = {}
     for r in rows:
-        line = CostedLine(code(r["Product"]), code(r["Component"]), r["Component description"],
-                          parse_number(r["Qty"]), r["UoM"], parse_number(r["Unit cost"]),
-                          parse_number(r["Value"]), r.get("Crcy", "MYR"))
+        qty, unit, value = (parse_number(r[k], german=True) for k in ("Qty", "Unit cost", "Value"))
+        if None in (qty, unit, value):
+            issues.append(bad_row(COSTED_FILE, r))
+            continue
+        line = CostedLine(code(r["Product"]), code(r["Component"]), r["Component description"], qty, r["UoM"],
+                          unit, value, r.get("Crcy", "MYR"))
         bom = costed.setdefault(line.product, CostedBom(line.product, r["Product description"], costing_date, [],
                                                         Decimal(0)))
         bom.lines.append(line)
@@ -139,10 +148,17 @@ def load_costed(folder: Path, issues: list[Issue]) -> dict[str, CostedBom]:
     return costed
 
 
+def bad_row(name: str, row: dict) -> Issue:
+    return Issue("bad_row", f"{name} line {row['_line']}: a number or date could not be read; the line is skipped")
+
+
 def load_conditions(folder: Path, issues: list[Issue]) -> list[Condition]:
     conditions = []
     for r in read_report(folder, CONDITIONS_FILE, issues)[1]:
-        conditions.append(Condition(code(r["Vendor"]), code(r["Material"]), parse_number(r["Net price"]),
-                                    r["Crcy"], parse_number(r["Per"]) or Decimal(1),
-                                    parse_date(r["Valid from"]), parse_date(r["Valid to"])))
+        price, per = parse_number(r["Net price"], german=True), parse_number(r["Per"], german=True) or Decimal(1)
+        start, end = parse_date(r["Valid from"]), parse_date(r["Valid to"])
+        if price is None or start is None or end is None:
+            issues.append(bad_row(CONDITIONS_FILE, r))
+            continue
+        conditions.append(Condition(code(r["Vendor"]), code(r["Material"]), price, r["Crcy"], per, start, end))
     return conditions

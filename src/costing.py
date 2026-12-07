@@ -89,8 +89,16 @@ def cross_check(ds) -> list[Issue]:
             if row.vendor is None:
                 if (material, row.supplier_raw) not in unknown:
                     unknown.add((material, row.supplier_raw))
+                    unit = "" if row.per else "; its price unit (per 1, 100 or 1000) is unknown"
                     issues.append(Issue("not_in_sap", f"'{row.supplier_raw}' is not a vendor in SAP; its prices are "
-                                                      "shown but not used in costing", row.source, material))
+                                                      f"listed but not used in costing{unit}", row.source, material))
+                continue
+            if not any(c.vendor == row.vendor and c.material == material for c in ds.conditions):
+                if (material, row.vendor) not in unknown:
+                    unknown.add((material, row.vendor))
+                    issues.append(Issue("no_sap_condition", f"'{row.supplier_raw}' has no SAP price for this item; "
+                                                            "its Excel prices are listed but not used in costing",
+                                        row.source, material))
                 continue
             if row.pending or row.price is None or row.effective > cutoff:
                 continue

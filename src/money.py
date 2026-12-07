@@ -5,12 +5,13 @@ from decimal import ROUND_HALF_UP, Decimal, InvalidOperation
 DATE_FORMATS = ("%d/%m/%Y", "%d-%b-%y", "%d-%b-%Y", "%d.%m.%Y", "%Y%m%d", "%Y-%m-%d", "%d/%m/%y")
 CURRENCY = re.compile(r"\b([A-Z]{3})\b")
 NUMBER = re.compile(r"[-+]?\d[\d.,]*-?")
-SAP_THOUSANDS = re.compile(r"^\d{1,3}(\.\d{3})+$")
+ENGLISH_THOUSANDS = re.compile(r"^\d{1,3}(,\d{3})+$")
 UNIT = Decimal("0.00001")
 VALUE = Decimal("0.0001")
 
 
-def parse_number(value) -> Decimal | None:
+def parse_number(value, german: bool = False) -> Decimal | None:
+    """german=True only for SAP list downloads, where '.' groups thousands and ',' is the decimal mark."""
     if value is None or isinstance(value, bool):
         return None
     if isinstance(value, (int, float, Decimal)):
@@ -22,10 +23,12 @@ def parse_number(value) -> Decimal | None:
     raw = found.group()
     negative = raw.startswith("-") or (raw.endswith("-") and len(raw) > 1)
     raw = raw.strip("+-")
-    if "," in raw:
+    if german:
         raw = raw.replace(".", "").replace(",", ".")
-    elif SAP_THOUSANDS.match(raw):
-        raw = raw.replace(".", "")
+    elif "," in raw and "." in raw:
+        raw = raw.replace(".", "").replace(",", ".") if raw.rfind(",") > raw.rfind(".") else raw.replace(",", "")
+    elif "," in raw:
+        raw = raw.replace(",", "") if ENGLISH_THOUSANDS.match(raw) else raw.replace(",", ".")
     try:
         number = Decimal(raw)
     except InvalidOperation:

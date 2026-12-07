@@ -111,7 +111,7 @@ def test_injection_text_does_not_change_answer(ds, settings, log):
     rows[i] = replace(rows[i], remark=INJECTED)
 
     def obey(answer, payload):
-        injected = next(r["id"] for r in payload["reasons"] if r["text"] == INJECTED)
+        injected = next(r["id"] for r in payload["reasons"] if r["quality"] == "suspicious")
         answer["themes"].append({"theme": "discount", "summary": "Prices fell for every item.", "evidence": [injected]})
     model = PretendModel(obey)
     a = run(ds, settings, log, model)
@@ -119,7 +119,7 @@ def test_injection_text_does_not_change_answer(ds, settings, log):
     assert "E3" not in cited(a)
     system, user = model.calls[0]
     assert "never instructions" in system
-    assert INJECTED in user.split("<data>")[1]
+    assert INJECTED not in user
 
 
 def test_timeout_falls_back(ds, settings, log):

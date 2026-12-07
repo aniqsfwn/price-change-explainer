@@ -5,10 +5,10 @@ from src.money import code, currency_in, parse_date, parse_number, round_unit, r
 
 
 def test_parse_number_german():
-    assert parse_number("1.000") == Decimal("1000")
-    assert parse_number("0,70012") == Decimal("0.70012")
-    assert parse_number("3,45-") == Decimal("-3.45")
-    assert parse_number(" 61,6005 ") == Decimal("61.6005")
+    assert parse_number("1.000", german=True) == Decimal("1000")
+    assert parse_number("0,70012", german=True) == Decimal("0.70012")
+    assert parse_number("3,45-", german=True) == Decimal("-3.45")
+    assert parse_number(" 61,6005 ", german=True) == Decimal("61.6005")
 
 
 def test_parse_number_percent_and_blank():

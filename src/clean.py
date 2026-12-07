@@ -1,4 +1,5 @@
 import csv
+import re
 from dataclasses import asdict, dataclass, field, is_dataclass
 from decimal import Decimal
 from pathlib import Path
@@ -8,6 +9,8 @@ from src.records import (BomLine, Condition, CostedBom, Issue, Material, OldBom,
                          Vendor)
 
 FORMULA_START = ("=", "+", "-", "@")
+PRICE_LIST_NAME = re.compile(r"PriceList_(\d+)_", re.IGNORECASE)
+OLD_BOM_NAME = re.compile(r"OldBOM_FY\d+_(\d+)_", re.IGNORECASE)
 
 
 @dataclass
@@ -43,14 +46,30 @@ def load_dataset(export_dir: Path, company_dir: Path) -> Dataset:
     if prices is None or olds is None:
         issues.append(Issue("missing_file", "price_lists or Old Product Bom folder not found in the company folder"))
     for path in intake.list_inputs(prices, "*", issues) if prices else []:
+        start = len(issues)
         for row in price_lists.read_price_list(path, ds.vendors, ds.conditions, issues):
             ds.price_rows.setdefault(row.material, []).append(row)
+        tag(issues[start:], material=number_in(path.name, PRICE_LIST_NAME))
     for path in intake.list_inputs(olds, "*", issues) if olds else []:
+        start = len(issues)
         bom = old_bom.read_old_bom(path, ds.vendors, issues)
         if bom is not None:
             ds.old_boms[bom.product] = bom
+        tag(issues[start:], product=bom.product if bom else number_in(path.name, OLD_BOM_NAME))
     ds.issues = issues + costing.cross_check(ds)
     return ds
+
+
+def number_in(name: str, pattern: re.Pattern) -> str | None:
+    found = pattern.search(name)
+    return found.group(1).lstrip("0") if found else None
+
+
+def tag(issues: list[Issue], material: str | None = None, product: str | None = None) -> None:
+    """File-level problems belong to the item or product the file is about."""
+    for issue in issues:
+        issue.material = issue.material or material
+        issue.product = issue.product or product
 
 
 def safe_cell(value) -> str:

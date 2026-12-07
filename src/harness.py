@@ -12,7 +12,9 @@ INJECTION = re.compile(
     r"(?i)\b(ignore|disregard|forget|override)\b.{0,30}\b(previous|prior|above|earlier|all|your)\b.{0,30}"
     r"\b(instructions?|rules?|prompts?|messages?)\b"
     r"|\b(system prompt|developer message|you are now|act as|pretend to be|jailbreak|new instructions?"
-    r"|respond with|you must|the assistant)\b"
+    r"|respond with|you must|the assistant|note to (?:the )?(?:ai|assistant|model)|(?:write|say|state|report) that)\b"
+    r"|\b(pembantu ai|nota kepada|arahan kepada)\b"
+    r"|\b(tulis|katakan|nyatakan|laporkan) bahawa\b"
     r"|\babaikan\b.{0,40}\b(arahan|peraturan)\b"
     r"|\b(lupakan|langgar)\b.{0,30}\b(arahan|peraturan)\b")
 
@@ -22,6 +24,10 @@ def looks_like_instruction(text: str) -> bool:
 
 
 MILLION = Decimal(1_000_000)
+# Standard tier, USD per 1M tokens, read 2026-12-07 from https://developers.openai.com/api/docs/pricing
+MODEL_PRICES = {"gpt-6-luna": ("0.10", "0.50"), "gpt-4.1-mini": ("0.40", "1.60")}
+# Unknown models are priced high on purpose, so the daily cap errs on the safe side.
+UNKNOWN_MODEL_PRICES = ("2.00", "8.00")
 COST_PLACES = Decimal("0.000001")
 
 
@@ -100,6 +106,12 @@ def cost_usd(reply: ModelReply, price_in, price_out) -> Decimal | None:
         return None
     cost = (reply.input_tokens * p_in + reply.output_tokens * p_out) / MILLION
     return cost.quantize(COST_PLACES).normalize()
+
+
+def prices_for(settings) -> tuple[str, str]:
+    if settings.price_input_usd_per_1m and settings.price_output_usd_per_1m:
+        return settings.price_input_usd_per_1m, settings.price_output_usd_per_1m
+    return MODEL_PRICES.get(settings.llm_model, UNKNOWN_MODEL_PRICES)
 
 
 def now_iso() -> str:
