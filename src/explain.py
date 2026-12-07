@@ -14,7 +14,8 @@ NUMBER = re.compile(r"\d+(?:[.,]\d+)*")
 QUOTED = re.compile(r"[\"“”]([^\"“”]+)[\"“”]|(?<!\w)['‘]([^'‘’]{3,})['’](?!\w)")
 PERCENT = re.compile(r"(?i)%|\bper ?cent\b")
 NUMERIC_KEYS = {"old_total", "new_total", "change", "old_value", "new_value", "share_of_change",
-                "supplier_price_effect", "exchange_rate_effect", "supplier_mix_effect", "unexplained", "old", "new"}
+                "supplier_price_effect", "exchange_rate_effect", "supplier_mix_effect", "unexplained", "old", "new",
+                "description", "product"}
 
 
 def load_prompt() -> tuple[str, str]:
@@ -53,7 +54,7 @@ def numbers_in(text: str) -> set[Decimal]:
 
 
 def numeric_values(payload) -> set[Decimal]:
-    """Numbers the AI may repeat: amounts from numeric fields only, never IDs, codes or dates."""
+    """Numbers the AI may repeat: amounts, and numbers inside item and product names; never IDs or dates."""
     found = set()
     if isinstance(payload, dict):
         for key, value in payload.items():

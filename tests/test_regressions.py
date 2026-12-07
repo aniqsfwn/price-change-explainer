@@ -173,3 +173,13 @@ def test_missing_costing_date_gives_no_products(folders):
     ds = clean.load_dataset(exports, company)
     assert compare.list_products(ds) == []
     assert "layout_unknown" in {i.kind for i in ds.issues}
+
+
+# Follow-up to finding 8: numbers inside item names are names, not invented amounts.
+def test_item_names_with_numbers_are_allowed(ds, settings, tmp_path):
+    def twist(answer, payload):
+        for theme in answer["themes"]:
+            if "E6" in theme["evidence"]:
+                theme["summary"] = "SCREW M4X12 PAN HEAD got cheaper."
+    answer = run(ds, settings, tmp_path, PretendModel(twist))
+    assert any(t.summary == "SCREW M4X12 PAN HEAD got cheaper." for t in answer.themes)

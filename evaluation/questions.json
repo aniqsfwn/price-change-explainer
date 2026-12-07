@@ -4104,7 +4104,8 @@
     "hard_cases": [
       "blank",
       "new_supplier",
-      "no_change"
+      "no_change",
+      "not_in_sap"
     ],
     "signed_off": false
   },

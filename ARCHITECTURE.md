@@ -38,13 +38,17 @@ SAP screens either: SE16 shows extra tables, but they have no download, so they 
 - It receives the product name, totals, the changed items with their code-computed effects, the 2026 remarks of
   those items with an ID and a quality grade, the flags and the theme names. No file paths, no unchanged items,
   no personal data (the files hold company names only).
-- Supplier text sits inside a `<data>` block that the system prompt calls data, never instructions.
+- Supplier text sits inside a `<data>` block that the system prompt calls data, never instructions; `<` is escaped
+  so no remark can close the block. Remarks that look like instructions (English or Malay) are graded
+  `suspicious` and sent as empty text: the page still shows them, the AI never sees them.
 - The reply must be JSON. Code then drops any theme that cites an unknown ID or a non-usable reason (blank, vague,
   contradicting, other currency, suspicious), quotes words that are not exactly a source remark, or contains a
-  number that is not in the input. A changed item the AI does not explain is listed as unexplained. If nothing
+  number or percentage that is not an amount in the input. A changed item the AI does not explain is listed as unexplained. If nothing
   survives, or the call fails, times out (30 s, 2 attempts), the key is missing, or the daily cost cap is reached,
   the rule-based answer is shown instead.
 - Every call is logged to `logs/runs.jsonl` (input, output, tokens, seconds, cost, check result), never the key.
+  Cost uses the prices in the settings, else the published prices of the known models, else deliberately high
+  prices, so the daily cap always counts.
 
 ## Protection points
 

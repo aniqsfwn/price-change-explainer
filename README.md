@@ -175,8 +175,9 @@ Full results and errors: [submission/evaluation.md](submission/evaluation.md).
 - **Files:** only `.csv`, `.txt` and `.xlsx`, at most 20 MB each; Excel lock files are skipped; spreadsheet
   formulas are never evaluated; broken or locked files are reported, not crashed on; CSV downloads neutralise
   cells that start with `=`, `+`, `-` or `@`.
-- **Prompt injection:** supplier text is passed as data in a marked block; remarks that look like instructions are
-  graded "suspicious" and can never be cited; the AI's reply is checked in code (IDs, exact quotes, no new numbers).
+- **Prompt injection:** supplier text is passed as data in a marked block that it cannot close; remarks that look
+  like instructions (English or Malay) are graded "suspicious", never sent to the AI and never cited; the AI's reply
+  is checked in code (IDs, exact quotes, no numbers or percentages of its own).
   A planted injection in the unseen evaluation set did not change the answer.
 - **Data sent to the AI:** only the changed items, their numbers and their 2026 remarks. No file paths, no personal
   data.
