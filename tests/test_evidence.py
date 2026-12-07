@@ -54,7 +54,7 @@ def test_blank_and_dash_no_reason(ds):
 def test_unchanged_price_needs_no_reason(ds):
     rows = ds.price_rows["100043"]
     i = next(i for i, r in enumerate(rows) if r.vendor == "100009" and r.effective == date(2026, 1, 1))
-    rows.append(replace(rows[i], effective=date(2026, 6, 1), remark="-"))
+    rows.append(replace(rows[i], effective=date(2026, 6, 1), remark="-", source=replace(rows[i].source, row=99)))
     _, ev = build(ds)
     same = next(r for r in ev.items["100043"].reasons if r.effective == date(2026, 6, 1))
     assert same.direction == "same" and same.quality == "no_change"
