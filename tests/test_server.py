@@ -107,3 +107,18 @@ def test_security_headers(client):
     assert headers["x-frame-options"] == "DENY"
     assert "default-src 'self'" in headers["content-security-policy"]
     assert headers["referrer-policy"] == "no-referrer"
+
+
+# A web page on another site must not make this program reload or spend on the AI.
+@pytest.mark.parametrize("headers", [{"Origin": "https://evil.example"}, {"Origin": "null"},
+                                     {"Origin": "http://localhost:9999"}, {"Sec-Fetch-Site": "cross-site"},
+                                     {"Sec-Fetch-Site": "same-site"}])
+def test_refuses_cross_site_api_calls(configured, headers):
+    assert configured.post("/api/reload", headers=headers).status_code == 403
+    assert configured.get("/api/answer/200004?ai=1", headers=headers).status_code == 403
+
+
+def test_allows_own_page_api_calls(configured):
+    own = {"Origin": BASE, "Sec-Fetch-Site": "same-origin"}
+    assert configured.post("/api/reload", headers=own).status_code == 200
+    assert configured.get("/api/status", headers={"Sec-Fetch-Site": "none"}).status_code == 200

@@ -23,6 +23,14 @@ HEADERS = {"Content-Security-Policy": "default-src 'self'; img-src 'self' data:;
            "Cache-Control": "no-store"}
 
 
+def cross_site(request: Request) -> bool:
+    """True when another web page sent the request (stops a site from triggering reloads or paid AI calls)."""
+    origin = request.headers.get("origin")
+    if origin is not None and origin != f"http://{request.headers.get('host', '')}":
+        return True
+    return request.headers.get("sec-fetch-site", "same-origin") in {"cross-site", "same-site"}
+
+
 class KeyTest(BaseModel):
     key: str
     model: str = ""
@@ -103,6 +111,8 @@ def create_app() -> FastAPI:
         client = request.client.host if request.client else ""
         if client not in LOCAL_HOSTS or host not in LOCAL_NAMES | {"::1"}:
             return JSONResponse({"error": "This program only answers on this computer."}, 403, headers=HEADERS)
+        if request.url.path.startswith("/api/") and cross_site(request):
+            return JSONResponse({"error": "Only this program's own page may call it."}, 403, headers=HEADERS)
         response = await call_next(request)
         response.headers.update(HEADERS)
         return response

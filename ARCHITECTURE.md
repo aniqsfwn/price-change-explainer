@@ -56,7 +56,7 @@ SAP screens either: SE16 shows extra tables, but they have no download, so they 
 | --- | --- |
 | The key | `.env` (developers) or `settings.json` in `%APPDATA%` (installed); read by `src/settings.py` (environment first); the browser only ever sees `••••` + last 4 characters (`/api/status`) |
 | Supplier text changing the AI's behaviour | Marked as data in `prompts/explain_v1.md`; instruction-like remarks graded `suspicious` and never citable (`src/evidence.py`, `src/harness.py`); output checks in `src/explain.py` |
-| Who can use the page | Server binds `127.0.0.1`; middleware rejects other clients and foreign `Host` headers (DNS rebinding) (`src/server.py`) |
+| Who can use the page | Server binds `127.0.0.1`; middleware rejects other clients, foreign `Host` headers (DNS rebinding) and API calls sent by other web pages (`Origin`, `Sec-Fetch-Site`), so a site cannot trigger a reload or a paid AI call (`src/server.py`) |
 | Showing supplier text | Inserted with `textContent` only (`src/web/app.js`); CSP `default-src 'self'`, `nosniff`, `DENY` framing |
 | Spreadsheet formulas and bad files | Values only, never evaluated; bad or locked files become issues, not crashes (`src/intake.py`); CSV downloads prefix `= + - @` cells with `'` (`src/clean.py`) |
 | First-run setup | `/api/setup/*` writes only `settings.json`; Save works only after the key test passed in the same session |

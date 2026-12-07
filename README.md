@@ -182,8 +182,8 @@ Full results and errors: [submission/evaluation.md](submission/evaluation.md).
   A planted injection in the unseen evaluation set did not change the answer.
 - **Data sent to the AI:** only the changed items, their numbers and their 2026 remarks. No file paths, no personal
   data.
-- **The page:** listens on `127.0.0.1` only, refuses other hosts, shows supplier text as text only, and sets a
-  content security policy.
+- **The page:** listens on `127.0.0.1` only, refuses other hosts, refuses API calls sent by other web pages, shows
+  supplier text as text only, and sets a content security policy.
 
 ## Assumptions, risks and limits
 
