@@ -8,7 +8,7 @@
 AppId={{6F3B2C1E-8A4D-4E5B-9C7A-2D1F0B3E4A51}
 AppName={#AppName}
 AppVersion={#AppVersion}
-AppPublisher=Aniq Safwan
+AppPublisher=Mohamad Aniq Safwan
 DefaultDirName={autopf}\PriceChangeExplainer
 DefaultGroupName={#AppName}
 PrivilegesRequired=lowest

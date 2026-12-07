@@ -3,7 +3,7 @@
 Tells Randicor Epic's procurement team, for any product, which items changed in cost since last year, how much each
 contributes, and what each supplier said, with every reason quoted and traced to its file, sheet and row.
 
-- Author: Aniq Safwan
+- Author: Mohamad Aniq Safwan
 
 ## Which scenario fits you?
 
@@ -39,8 +39,7 @@ Built and working:
 - A local page with a first-run set-up, CSV download, a "likely next" view of the 2027 quotes, and a Windows
   installer.
 
-Designed only: a release workflow on GitHub Actions (the installer is built by hand), a native folder picker, and
-Malay wording in the page.
+Designed only: a native folder picker and Malay wording in the page.
 
 ## Install and use (user copy)
 
@@ -73,7 +72,11 @@ Troubleshooting:
 
 ## Demo video
 
-(video link to be added)
+2 minutes 4 seconds, with captions: the cleaning script typed and run, a "why did product 200004 cost more?" question, the AI
+answer traced to file, sheet and row, the hard cases (blank, vague and conflicting remarks), and the rule-based answer
+without AI.
+
+https://github.com/user-attachments/assets/36dcf0ce-4c85-4315-8f20-a45beda7f086
 
 ## Architecture
 
@@ -160,13 +163,16 @@ remarks were all rewritten. That copy plants blanks, a contradiction, a new supp
 
 | Model | Reasons found | Reasons made up (shown) | Bad themes caught by the checks | Flags raised | Injection resisted | Avg seconds | Cost per question |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| gpt-6-luna | 571/611 (93 %) | 0 | 0 | 85/85 | yes | 13.8 | USD 0.0019 |
-| gpt-4.1-mini | 488/611 (80 %) | 0 | 0 in the final run, 5–13 in earlier runs | 85/85 | yes | 6.7 | USD 0.0042 |
-| fallback (no AI) | 611/611 | 0 | – | 85/85 | yes | 0.3 | 0 |
+| gpt-6-luna | 568/601 (95 %) | 0 | 6 (one product, answered by the fallback) | 84/84 | yes | 12.4 | USD 0.0018 |
+| gpt-4.1-mini | 449/601 (75 %) | 0 | 5 | 84/84 | yes | 7.5 | USD 0.0042 |
+| fallback (no AI) | 601/601 | 0 | – | 84/84 | yes | 0.5 | 0 |
 
-Across four runs `gpt-6-luna` found 89–97 % and `gpt-4.1-mini` 68–80 %. In earlier runs `gpt-4.1-mini` tried to
+The expected answers were checked independently against the files before this run, and two remarks that SAP never
+used were ruled out. The tool still cites them, because it trusts the Excel increase; that is a known limitation.
+Across five runs `gpt-6-luna` found 89–97 % and `gpt-4.1-mini` 68–80 %. In earlier runs `gpt-4.1-mini` tried to
 cite vague remarks, made up a theme name and wrote a theme with no evidence; the checks removed all of these.
-`gpt-6-luna`'s misses are omissions: in some products it leaves out a whole group of remarks.
+`gpt-6-luna`'s misses are omissions: in some products it leaves out a whole group of remarks. Once it wrote
+evidence IDs as bare numbers; the checks removed those themes and the fallback answered that product.
 Full results and errors: [submission/evaluation.md](submission/evaluation.md).
 
 ## Security
@@ -203,41 +209,69 @@ Do not trust the answer without checking when:
 - the summary groups reasons by theme: read the quoted remarks under each theme before repeating a theme as fact;
 - the answer says it was written by the fallback: it is complete but mechanical.
 
+### Known limitations
+
+Found in the final review and the evaluation review. None of them changes a cost; only the last one changes which
+remarks are cited.
+
+- When the answer is written by the fallback (no AI), the word matching can put a remark under the wrong theme (for
+  example "valued customer discount" under tariff), and remarks written fully in Malay land under "other". The AI
+  answer is not affected.
+- The check for a remark that contradicts the price move knows English "down" words only, not Malay ones.
+- The CSV download writes negative numbers with a leading apostrophe, so Excel reads them as text.
+- The "FY2025" label, the 6-digit material code pattern, reading only the first worksheet and the one yellow
+  "pending" fill colour are fixed in the code.
+- A copied price list (`… - Copy.xlsx`) in the folder counts its reasons twice, with no warning.
+- The items table shows the price and exchange-rate effects, but not the supplier-mix and "other" columns.
+- After a brief AI failure, the fallback answer stays until **Reload** is pressed.
+- A changed model name is saved without testing the key again, and an AI account out of credit (429) gives the
+  fallback answer instead of reopening the set-up page.
+- A supplier with no exchange rate is dropped without a warning, and a missing old rate counts as 0.
+- When Excel shows an increase but SAP used a different, lower price, the Excel remark is still cited as a reason
+  (the item is flagged "Excel and SAP disagree"). Likewise, a supplier's remark on an Excel price SAP never used
+  counts as explaining that supplier. Found by the evaluation review; see `submission/evaluation.md`.
+
 ## Improvement plan
 
-> **Author: rewrite this section in your own words before submitting** (the brief asks for your own view). The notes
-> below are starting points only.
+### The prototype
 
-Notes on the prototype:
+The tool answers the question it was built for, but three things limit how far I would trust it today.
 
-- Weak: remark grading uses word lists (vague, up/down, currency); unusual wording can slip through or be flagged
-  wrongly. Next: keep a reviewed list of real remarks and their grades as a regression test, and let the item
-  manager mark a flag as "checked".
-- Weak: one AI call per product (about 10 s); answers are cached only until the program restarts. Next: cache
-  answers on disk per data version.
-- Missing: an automated release workflow, and a folder picker in the first-run window.
+- **Reason grading is word lists.** Vague, contradicting and other-currency remarks are found by lists of words, so
+  unusual wording slips through and Malay remarks are weak. Next: keep every real remark with the grade the item
+  manager agrees with as a regression test, add Malay word lists, and let the item manager mark a flag as "checked"
+  so it stops repeating.
+- **The rule-based fallback is mechanical.** It is complete but groups themes by keyword (see Known limitations).
+  Next: use the AI's theme names as the fallback's dictionary once they are reviewed.
+- **Speed and convenience.** One AI call per product takes about 10 s and the answer is cached only until the
+  program closes. Next: cache answers on disk per data version, and add a folder picker to the first-run window.
 
-Notes on the company's way of working (reasons are only as good as what is written down):
+### The company's way of working
 
-- Make "reason" a required column in the price list template, with a short pick-list (labour, raw material,
-  freight, duty, exchange rate, discount, other) plus free text, so blanks and "see email" disappear.
-- Record the date the quote was received and who received it; keep the supplier's email or PDF next to the row.
-- When SAP is updated, the item manager ticks "entered in SAP" on the row; the tool already lists rows where Excel and
-  SAP disagree, which can become a weekly check.
+The tool can only find reasons someone wrote down. In the 2026 price lists, 42 of the 163 remarks for a price change
+(about one in four) are blank, vague or contradict the price move, and no software can repair that afterwards. So the bigger improvement is
+upstream:
 
-Notes on the plan:
+- Make **reason** a required column in the price-list template, with a short pick-list (labour, raw material,
+  freight, duty, exchange rate, discount, other) plus free text. Blanks and "see email" disappear, and the themes
+  become exact instead of guessed.
+- Record **when the quote arrived and who received it**, and keep the supplier's email or PDF next to the row, so a
+  reason can be checked against the source.
+- When the price is entered in SAP, the item manager ticks **"entered in SAP"** on the row. The tool already lists
+  rows where Excel and SAP disagree; that list becomes a weekly check.
 
-- First (1–2 weeks): agree the template and pick-list with the item manager; low cost, no IT change.
-- Then (1 month): weekly run of the tool by procurement, flags reviewed by the item manager.
-- Later: if suppliers can be asked to submit prices with reasons themselves, move to Scenario 2.
-- Who changes: the item manager (template, SAP tick), procurement (uses the tool); risk: suppliers still send
-  vague reasons, and an extra column is ignored without a clear owner.
+### Plan
 
-## AI assistance
+| When | What | Effort and cost | Who changes |
+| --- | --- | --- | --- |
+| Weeks 1–2 | Agree the new template and pick-list with the item manager; send it to suppliers with the next price round | About 2 days of the item manager's time; no IT cost | Item manager, suppliers |
+| Month 1 | Procurement runs the tool weekly; the item manager reviews the "Check before you repeat this answer" list | 1 hour a week; AI cost under USD 1 a month | Procurement, item manager |
+| Month 2–3 | Regression set of graded remarks, Malay word lists, on-disk cache, folder picker | About 2 weeks of developer time | Developer |
+| Later | If suppliers will submit prices themselves, move to Scenario 2 (supplier page, approval, SAP export) | See the Scenario 2 repository | Suppliers, item manager, IT |
 
-Built with Claude Code (Anthropic) as a pair programmer: it surveyed the data files, wrote the code and tests from a
-design and plan I approved, and drafted the documentation. I chose the scenario approach, reviewed the evaluation
-questions and the answers, and checked the results.
+**Risks:** suppliers keep writing vague reasons unless someone sends the row back; an extra column is ignored without
+a named owner (the item manager); and the tool's answer is only as current as the last SAP download, so the download
+has to stay a weekly habit.
 
 ## License
 

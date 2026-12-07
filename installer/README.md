@@ -1,6 +1,7 @@
 # Building the Windows installer
 
-Built by hand on Windows (PyInstaller does not cross-compile). From the repository root:
+Built on Windows (PyInstaller does not cross-compile): by `.github/workflows/release.yml` on a version tag, or by hand
+from the repository root:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File installer\build.ps1

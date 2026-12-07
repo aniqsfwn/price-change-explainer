@@ -95,8 +95,8 @@ See `installer/README.md`. In short, on Windows with Inno Setup installed:
 powershell -ExecutionPolicy Bypass -File installer\build.ps1
 ```
 
-The installer is built by hand and attached to a GitHub Release; there is no release workflow. Test it on a clean
-Windows machine with no Python before publishing.
+`.github/workflows/release.yml` builds the same installer on a Windows runner when a `v*` tag is pushed, and attaches it
+to the GitHub Release. Test it on a clean Windows machine with no Python before publishing.
 
 ## Working rules
 

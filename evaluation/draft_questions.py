@@ -2,7 +2,7 @@
 
 Held-out set: expected reasons are the 2026 remarks read straight from the Excel cells (openpyxl, not the
 explainer's reader) for every supplier price move of a changed item. Variant set: expected answers come from
-answer_key.json, written when the variants were planted. The author reviews the result before it is used.
+answer_key.json, written when the variants were planted. The result is reviewed against the files before it is used.
 """
 import argparse
 import json

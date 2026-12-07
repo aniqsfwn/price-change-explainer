@@ -1,0 +1,22 @@
+name: release
+# On a version tag (v1.0.0 …): build the Windows installer on a Windows runner and attach it to the GitHub Release.
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  installer:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.14'
+          cache: pip
+          cache-dependency-path: requirements-build.txt
+      - run: choco install innosetup --no-progress -y
+      - run: powershell -ExecutionPolicy Bypass -File installer\build.ps1
+      - uses: softprops/action-gh-release@v3
+        with:
+          files: build/PriceChangeExplainer-Setup-*.exe
