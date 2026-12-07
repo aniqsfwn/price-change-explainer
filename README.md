@@ -44,7 +44,7 @@ Malay wording in the page.
 
 ## Install and use (user copy)
 
-1. **Download** `PriceChangeExplainer-Setup-1.0.0.exe` from the
+1. **Download** `PriceChangeExplainer-Setup-1.0.1.exe` from the
    [Releases page](https://github.com/aniqsfwn/price-change-explainer/releases).
 2. **Run it.** Windows may say "Windows protected your PC" because the installer is not code-signed: click
    **More info**, then **Run anyway**. Follow the screens.

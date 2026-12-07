@@ -9,7 +9,7 @@ powershell -ExecutionPolicy Bypass -File installer\build.ps1
 It needs Python 3.12+ and Inno Setup 6 or 7 (https://jrsoftware.org/isdl.php). Output:
 
 - `dist\PriceChangeExplainer\` – the program folder (PyInstaller, one folder, console window kept).
-- `build\PriceChangeExplainer-Setup-1.0.0.exe` – the installer to attach to a GitHub Release.
+- `build\PriceChangeExplainer-Setup-1.0.1.exe` – the installer to attach to a GitHub Release.
 
 | File | Job |
 | --- | --- |

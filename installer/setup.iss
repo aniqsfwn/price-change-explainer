@@ -1,6 +1,6 @@
 ; Inno Setup script: wraps the PyInstaller folder into one Windows installer. Build with installer\build.ps1.
 #define AppName "Price Change Explainer"
-#define AppVersion "1.0.0"
+#define AppVersion "1.0.1"
 #define AppExe "PriceChangeExplainer.exe"
 #define DataFolder "PriceChangeExplainer"
 
