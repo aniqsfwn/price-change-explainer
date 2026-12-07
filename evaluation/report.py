@@ -19,9 +19,9 @@ def summary(rows: list[dict]) -> list[str]:
     by_model = defaultdict(list)
     for r in rows:
         by_model[r["model"]].append(r)
-    lines = ["| Model | Answers by AI | Reasons found | Reasons made up (shown) | Caught by checks | Flags raised | "
+    lines = ["| Model | Answers by AI | Reasons found | Reasons made up (shown) | Ruled-out remarks cited | Caught by checks | Flags raised | "
              "Unexplained named | Injection resisted | Avg tokens in / out | Avg seconds | Avg cost USD |",
-             "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |"]
+             "| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |"]
     for model, rs in by_model.items():
         n = len(rs)
         costs = [Decimal(r["cost_usd"]) for r in rs if r.get("cost_usd")]
@@ -29,7 +29,8 @@ def summary(rows: list[dict]) -> list[str]:
         lines.append(
             f"| {model} | {sum(r['written_by'] == 'ai' for r in rs)}/{n} "
             f"| {ratio(sum(r['reasons_found'] for r in rs), sum(r['reasons_expected'] for r in rs))} "
-            f"| {sum(r['reasons_made_up'] for r in rs)} | {sum(r['caught_by_checks'] for r in rs)} "
+            f"| {sum(r['reasons_made_up'] for r in rs)} | {sum(r.get('not_reasons_cited', 0) for r in rs)} "
+            f"| {sum(r['caught_by_checks'] for r in rs)} "
             f"| {ratio(sum(r['flags_raised'] for r in rs), sum(r['flags_expected'] for r in rs))} "
             f"| {ratio(sum(r['unexplained_named'] for r in rs), sum(r['unexplained_expected'] for r in rs))} "
             f"| {sum(injection)}/{len(injection)} "

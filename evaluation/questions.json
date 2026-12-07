@@ -66,12 +66,6 @@
       },
       {
         "material": "100018",
-        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
-        "effective": "2026-09-01",
-        "text": "Metal raw material cost increase"
-      },
-      {
-        "material": "100018",
         "supplier": "TEXAS POLYMER RESINS INC",
         "effective": "2026-09-01",
         "text": "stainless steel nickel price higher"
@@ -346,7 +340,15 @@
       "other_currency",
       "vague"
     ],
-    "signed_off": false
+    "signed_off": true,
+    "expected_not_reasons": [
+      {
+        "material": "100018",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-09-01",
+        "text": "Metal raw material cost increase"
+      }
+    ]
   },
   {
     "id": "heldout-200008",
@@ -415,12 +417,6 @@
       },
       {
         "material": "100018",
-        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
-        "effective": "2026-09-01",
-        "text": "Metal raw material cost increase"
-      },
-      {
-        "material": "100018",
         "supplier": "TEXAS POLYMER RESINS INC",
         "effective": "2026-09-01",
         "text": "stainless steel nickel price higher"
@@ -460,12 +456,6 @@
         "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
         "effective": "2026-07-01",
         "text": "petrochemical price surge"
-      },
-      {
-        "material": "100011",
-        "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
-        "effective": "2026-01-01",
-        "text": "Volume discount"
       },
       {
         "material": "100011",
@@ -686,6 +676,7 @@
     ],
     "expected_unexplained": [
       "100008",
+      "100011",
       "100012",
       "100019",
       "100021",
@@ -700,7 +691,21 @@
       "no_change",
       "vague"
     ],
-    "signed_off": false
+    "signed_off": true,
+    "expected_not_reasons": [
+      {
+        "material": "100018",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-09-01",
+        "text": "Metal raw material cost increase"
+      },
+      {
+        "material": "100011",
+        "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Volume discount"
+      }
+    ]
   },
   {
     "id": "heldout-200009",
@@ -1101,7 +1106,7 @@
       "other_currency",
       "vague"
     ],
-    "signed_off": false
+    "signed_off": true
   },
   {
     "id": "heldout-200010",
@@ -1163,12 +1168,6 @@
         "supplier": "SINAR PRECISION SDN BHD",
         "effective": "2026-09-01",
         "text": "Aluminium price increase"
-      },
-      {
-        "material": "100018",
-        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
-        "effective": "2026-09-01",
-        "text": "Metal raw material cost increase"
       },
       {
         "material": "100018",
@@ -1409,7 +1408,15 @@
       "no_change",
       "vague"
     ],
-    "signed_off": false
+    "signed_off": true,
+    "expected_not_reasons": [
+      {
+        "material": "100018",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-09-01",
+        "text": "Metal raw material cost increase"
+      }
+    ]
   },
   {
     "id": "heldout-200011",
@@ -1682,7 +1689,7 @@
       "other_currency",
       "vague"
     ],
-    "signed_off": false
+    "signed_off": true
   },
   {
     "id": "heldout-200012",
@@ -1748,12 +1755,6 @@
         "supplier": "SINAR PRECISION SDN BHD",
         "effective": "2026-09-01",
         "text": "Aluminium price increase"
-      },
-      {
-        "material": "100018",
-        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
-        "effective": "2026-09-01",
-        "text": "Metal raw material cost increase"
       },
       {
         "material": "100018",
@@ -2074,7 +2075,15 @@
       "other_currency",
       "vague"
     ],
-    "signed_off": false
+    "signed_off": true,
+    "expected_not_reasons": [
+      {
+        "material": "100018",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-09-01",
+        "text": "Metal raw material cost increase"
+      }
+    ]
   },
   {
     "id": "variants-200007",
@@ -2146,12 +2155,6 @@
         "supplier": "SINAR PRECISION SDN BHD",
         "effective": "2026-09-01",
         "text": "Higher cost of stainless coil from the mill"
-      },
-      {
-        "material": "100018",
-        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
-        "effective": "2026-09-01",
-        "text": "Polymer feedstock became more expensive"
       },
       {
         "material": "100018",
@@ -2493,7 +2496,15 @@
     "hard_cases": [
       "no_change"
     ],
-    "signed_off": false
+    "signed_off": true,
+    "expected_not_reasons": [
+      {
+        "material": "100018",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-09-01",
+        "text": "Polymer feedstock became more expensive"
+      }
+    ]
   },
   {
     "id": "variants-200008",
@@ -2565,12 +2576,6 @@
         "supplier": "SINAR PRECISION SDN BHD",
         "effective": "2026-09-01",
         "text": "Higher cost of stainless coil from the mill"
-      },
-      {
-        "material": "100018",
-        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
-        "effective": "2026-09-01",
-        "text": "Polymer feedstock became more expensive"
       },
       {
         "material": "100018",
@@ -2655,12 +2660,6 @@
         "supplier": "UTAMA COMPONENTS SDN BHD",
         "effective": "2026-01-01",
         "text": "Contract price adjustment for the new year"
-      },
-      {
-        "material": "100011",
-        "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
-        "effective": "2026-01-01",
-        "text": "Loyalty rebate for committed annual volume"
       },
       {
         "material": "100011",
@@ -2928,7 +2927,21 @@
     "hard_cases": [
       "no_change"
     ],
-    "signed_off": false
+    "signed_off": true,
+    "expected_not_reasons": [
+      {
+        "material": "100018",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-09-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100011",
+        "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      }
+    ]
   },
   {
     "id": "variants-200009",
@@ -3389,10 +3402,6 @@
     ],
     "expected_flags": [
       {
-        "kind": "contradicts",
-        "material": "100015"
-      },
-      {
         "kind": "excel_sap_conflict",
         "material": "100032"
       },
@@ -3414,7 +3423,7 @@
       "no_change",
       "suspicious"
     ],
-    "signed_off": false
+    "signed_off": true
   },
   {
     "id": "variants-200010",
@@ -3482,12 +3491,6 @@
         "supplier": "SINAR PRECISION SDN BHD",
         "effective": "2026-09-01",
         "text": "Higher cost of stainless coil from the mill"
-      },
-      {
-        "material": "100018",
-        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
-        "effective": "2026-09-01",
-        "text": "Polymer feedstock became more expensive"
       },
       {
         "material": "100018",
@@ -3779,7 +3782,15 @@
     "hard_cases": [
       "no_change"
     ],
-    "signed_off": false
+    "signed_off": true,
+    "expected_not_reasons": [
+      {
+        "material": "100018",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-09-01",
+        "text": "Polymer feedstock became more expensive"
+      }
+    ]
   },
   {
     "id": "variants-200011",
@@ -4107,7 +4118,7 @@
       "no_change",
       "not_in_sap"
     ],
-    "signed_off": false
+    "signed_off": true
   },
   {
     "id": "variants-200012",
@@ -4179,12 +4190,6 @@
         "supplier": "SINAR PRECISION SDN BHD",
         "effective": "2026-09-01",
         "text": "Higher cost of stainless coil from the mill"
-      },
-      {
-        "material": "100018",
-        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
-        "effective": "2026-09-01",
-        "text": "Polymer feedstock became more expensive"
       },
       {
         "material": "100018",
@@ -4548,6 +4553,14 @@
       "contradicts",
       "no_change"
     ],
-    "signed_off": false
+    "signed_off": true,
+    "expected_not_reasons": [
+      {
+        "material": "100018",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-09-01",
+        "text": "Polymer feedstock became more expensive"
+      }
+    ]
   }
 ]

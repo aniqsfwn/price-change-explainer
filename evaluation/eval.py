@@ -41,7 +41,10 @@ def score(q: dict, data: dict, problems: list[str]) -> dict:
     cited_keys = {key(r["material"], r["vendor_name"], r["effective"]) for r in cited}
     expected = {key(x["material"], x["supplier"], x["effective"]): x["text"] for x in q["expected_quotes"]}
     texts = {x["text"] for x in q["expected_quotes"] if x["text"]}
-    made_up = [r["id"] for r in cited if key(r["material"], r["vendor_name"], r["effective"]) not in expected]
+    # Real remarks the reviewer ruled out (for example an Excel increase SAP never used): wrong to cite, but not made up.
+    not_reasons = {key(x["material"], x["supplier"], x["effective"]) for x in q.get("expected_not_reasons", [])}
+    made_up = [r["id"] for r in cited
+               if key(r["material"], r["vendor_name"], r["effective"]) not in set(expected) | not_reasons]
     misquotes = [s for t in data["themes"] for s in QUOTED.findall(t["summary"]) if s.strip() not in texts]
     flags = {(f["kind"], f["material"]) for it in data["evidence"]["items"].values() for f in it["flags"]}
     want_flags = {(f["kind"], f["material"]) for f in q["expected_flags"]}
@@ -49,6 +52,7 @@ def score(q: dict, data: dict, problems: list[str]) -> dict:
     return {
         "reasons_found": len(cited_keys & set(expected)), "reasons_expected": len(expected),
         "reasons_made_up": len(made_up) + len(misquotes), "made_up_detail": made_up + misquotes,
+        "not_reasons_cited": len(cited_keys & not_reasons),
         "caught_by_checks": sum("dropped" in p for p in problems),
         "flags_raised": len(want_flags & flags), "flags_expected": len(want_flags),
         "unexplained_named": len(set(q["expected_unexplained"]) & set(data["unexplained"])),
