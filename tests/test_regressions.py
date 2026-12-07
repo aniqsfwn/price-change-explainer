@@ -183,3 +183,12 @@ def test_item_names_with_numbers_are_allowed(ds, settings, tmp_path):
                 theme["summary"] = "SCREW M4X12 PAN HEAD got cheaper."
     answer = run(ds, settings, tmp_path, PretendModel(twist))
     assert any(t.summary == "SCREW M4X12 PAN HEAD got cheaper." for t in answer.themes)
+
+
+def test_material_codes_are_allowed(ds, settings, tmp_path):
+    def twist(answer, payload):
+        for theme in answer["themes"]:
+            if "E6" in theme["evidence"]:
+                theme["summary"] = "Item 100043 got cheaper."
+    answer = run(ds, settings, tmp_path, PretendModel(twist))
+    assert any(t.summary == "Item 100043 got cheaper." for t in answer.themes)
