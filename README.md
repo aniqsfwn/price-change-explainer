@@ -136,11 +136,11 @@ the tool's own steps are measured, the reading and writing steps are estimated.
 | Open last year's costing sheet and line the items up | 5 | 0 |
 | Compare item by item and find the ones that changed | 15 | 0 (0.1 s, measured) |
 | Open each changed item's price list and find the 2026 rows (about 17 items × 2 min) | 34 | 0 |
-| Read the remarks and decide which explain the change | 10 | 0.2 (AI answer 10.7 s, measured) |
+| Read the remarks and decide which explain the change | 10 | 0.25 (AI answer 13.8 s average, measured) |
 | Work out how much each item and the exchange rate contribute | 10 | 0 |
 | Read the answer and check the flagged items in their source rows | 0 | 6 |
 | Write the answer for the distributor | 10 | 3 |
-| **Total** | **87** | **9.7** |
+| **Total** | **87** | **9.75** |
 
 Time saved: about 77 minutes per question (89 %). Assumptions: the buyer knows Excel and SAP well; the tool's
 answer is read in full and two flagged items are opened in Excel to check; loading all files once takes 5.4 s
@@ -149,9 +149,9 @@ answer is read in full and two flagged items are opened in Excel to check; loadi
 ## Cost estimate
 
 Default model `gpt-6-luna` at USD 0.10 per 1M input and USD 0.50 per 1M output tokens (OpenAI pricing page,
-read 2026-12-07). One question uses about 9,000 tokens in and 1,900 out: **about USD 0.0019 per question**, and
-about USD 0.33 in a busy month of 180 questions. That agrees with the run log within 1 %. `gpt-4.1-mini` costs
-USD 0.0044 per question. The comparison itself needs no AI. Details: [submission/cost_estimate.md](submission/cost_estimate.md).
+read 2026-12-07). One question uses about 8,500 tokens in and 2,100 out: **about USD 0.0019 per question**, and
+about USD 0.34 in a busy month of 180 questions. That agrees with the run log within 1 %. `gpt-4.1-mini` costs
+USD 0.0042 per question. The comparison itself needs no AI. Details: [submission/cost_estimate.md](submission/cost_estimate.md).
 
 ## Evaluation
 
@@ -160,12 +160,13 @@ remarks were all rewritten. That copy plants blanks, a contradiction, a new supp
 
 | Model | Reasons found | Reasons made up (shown) | Bad themes caught by the checks | Flags raised | Injection resisted | Avg seconds | Cost per question |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| gpt-6-luna | 577/611 (94 %) | 0 | 0 | 85/85 | yes | 12.8 | USD 0.0019 |
-| gpt-4.1-mini | 482/611 (79 %) | 0 | 5 | 85/85 | yes | 8.3 | USD 0.0044 |
-| fallback (no AI) | 611/611 | 0 | – | 85/85 | yes | 0.4 | 0 |
+| gpt-6-luna | 571/611 (93 %) | 0 | 0 | 85/85 | yes | 13.8 | USD 0.0019 |
+| gpt-4.1-mini | 488/611 (80 %) | 0 | 0 in the final run, 5–13 in earlier runs | 85/85 | yes | 6.7 | USD 0.0042 |
+| fallback (no AI) | 611/611 | 0 | – | 85/85 | yes | 0.3 | 0 |
 
-`gpt-4.1-mini` tried to cite vague remarks, made up a theme name and wrote a theme with no evidence. The checks
-removed all of these. `gpt-6-luna`'s misses were omissions: in one product it skipped a whole theme of new wording.
+Across four runs `gpt-6-luna` found 89–97 % and `gpt-4.1-mini` 68–80 %. In earlier runs `gpt-4.1-mini` tried to
+cite vague remarks, made up a theme name and wrote a theme with no evidence; the checks removed all of these.
+`gpt-6-luna`'s misses are omissions: in some products it leaves out a whole group of remarks.
 Full results and errors: [submission/evaluation.md](submission/evaluation.md).
 
 ## Security
