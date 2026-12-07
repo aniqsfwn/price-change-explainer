@@ -4,7 +4,7 @@ from collections import Counter
 from dataclasses import replace
 from pathlib import Path
 
-from src import clean, costing, explain
+from src import clean, costing, explain, launcher
 from src.answer import to_json
 from src.settings import load_settings
 
@@ -56,6 +56,8 @@ def main() -> None:
     cmd.add_argument("--no-ai", action="store_true", help="use the rule-based answer only")
     cmd.add_argument("--json", action="store_true")
     cmd.set_defaults(run=run_explain)
+    cmd = sub.add_parser("serve", help="start the local page")
+    cmd.set_defaults(run=lambda args: launcher.main())
     args = parser.parse_args()
     args.run(args)
 

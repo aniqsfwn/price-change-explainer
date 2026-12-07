@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Price change explainer</title>
+  <link rel="stylesheet" href="/static/style.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <header class="bar">
+    <h1>Price change explainer</h1>
+    <nav><a href="/setup">Settings</a></nav>
+  </header>
+  <main>
+    <section class="picker" aria-label="Choose a product">
+      <label for="product">Product</label>
+      <select id="product" disabled><option>Loading products…</option></select>
+      <label class="check"><input type="checkbox" id="use-ai" checked> Ask the AI for a summary</label>
+      <a id="download" class="button secondary" hidden>Download CSV</a>
+    </section>
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+    <div id="answer" hidden>
+      <section class="totals" aria-labelledby="totals-title">
+        <h2 id="totals-title"></h2>
+        <div class="figures">
+          <div><span class="label">FY2025 material cost</span><span id="old-total" class="num"></span></div>
+          <div><span class="label">Material cost now (SAP)</span><span id="new-total" class="num"></span></div>
+          <div><span class="label">Change</span><span id="change" class="num"></span></div>
+          <div><span class="label">Of which exchange rates</span><span id="fx" class="num"></span></div>
+        </div>
+        <p id="written-by" class="small"></p>
+      </section>
+      <section aria-labelledby="why-title">
+        <h2 id="why-title">Why it changed</h2>
+        <div id="themes"></div>
+        <div id="caveats"></div>
+      </section>
+      <section aria-labelledby="items-title">
+        <h2 id="items-title">Items that changed</h2>
+        <div class="table-wrap"><table id="items">
+          <thead><tr><th scope="col">Item</th><th scope="col" class="num">FY2025</th><th scope="col" class="num">Now</th>
+            <th scope="col" class="num">Change</th><th scope="col" class="num">Share</th>
+            <th scope="col" class="num">Supplier prices</th><th scope="col" class="num">Exchange rates</th>
+            <th scope="col">Reasons</th></tr></thead>
+          <tbody></tbody>
+        </table></div>
+      </section>
+      <section aria-labelledby="flags-title">
+        <h2 id="flags-title">Check before you repeat this answer</h2>
+        <ul id="flags" class="flags"></ul>
+      </section>
+      <section aria-labelledby="next-title">
+        <h2 id="next-title">Likely next (quotes after the SAP costing date)</h2>
+        <div class="table-wrap"><table id="outlook">
+          <thead><tr><th scope="col">Item</th><th scope="col">Supplier</th><th scope="col">From</th>
+            <th scope="col" class="num">Old</th><th scope="col" class="num">New</th><th scope="col">Remark</th>
+            <th scope="col">Source</th></tr></thead>
+          <tbody></tbody>
+        </table></div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
