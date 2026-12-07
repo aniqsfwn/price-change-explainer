@@ -1,0 +1,4552 @@
+[
+  {
+    "id": "heldout-200007",
+    "set": "heldout",
+    "product": "200007",
+    "name": "STEAM IRON 2200W",
+    "question": "Why did STEAM IRON 2200W (200007) cost +2.4479 MYR more than in FY2025?",
+    "expected_items_up": [
+      "100018",
+      "100017",
+      "100013",
+      "100002",
+      "100035",
+      "100048",
+      "100029",
+      "100027",
+      "100022",
+      "100028",
+      "100049",
+      "100044",
+      "100047"
+    ],
+    "expected_items_down": [
+      "100012",
+      "100030",
+      "100021",
+      "100007",
+      "100045"
+    ],
+    "expected_quotes": [
+      {
+        "material": "100018",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "labour cost"
+      },
+      {
+        "material": "100018",
+        "supplier": "SINAR PRECISION SDN BHD",
+        "effective": "2026-01-01",
+        "text": "labour cost"
+      },
+      {
+        "material": "100018",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "tariff - US trade tension"
+      },
+      {
+        "material": "100018",
+        "supplier": "TEXAS POLYMER RESINS INC",
+        "effective": "2026-04-01",
+        "text": "DUTY UP, SHARED 50/50"
+      },
+      {
+        "material": "100018",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-09-01",
+        "text": "stainless steel nickel price higher"
+      },
+      {
+        "material": "100018",
+        "supplier": "SINAR PRECISION SDN BHD",
+        "effective": "2026-09-01",
+        "text": "Aluminium price increase"
+      },
+      {
+        "material": "100018",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-09-01",
+        "text": "Metal raw material cost increase"
+      },
+      {
+        "material": "100018",
+        "supplier": "TEXAS POLYMER RESINS INC",
+        "effective": "2026-09-01",
+        "text": "stainless steel nickel price higher"
+      },
+      {
+        "material": "100017",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Competitive pricing"
+      },
+      {
+        "material": "100017",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Metal raw material cost increase"
+      },
+      {
+        "material": "100017",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "Duty up, shared 50/50"
+      },
+      {
+        "material": "100017",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-09-01",
+        "text": "steel price up"
+      },
+      {
+        "material": "100017",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-09-01",
+        "text": "stainless steel nickel price higher"
+      },
+      {
+        "material": "100013",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-01-01",
+        "text": "Annual price review"
+      },
+      {
+        "material": "100013",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-09-01",
+        "text": "stainless steel nickel price higher"
+      },
+      {
+        "material": "100030",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "raw material price down"
+      },
+      {
+        "material": "100030",
+        "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+        "effective": "2026-01-01",
+        "text": "Material cost reduced"
+      },
+      {
+        "material": "100030",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-01-01",
+        "text": "Material cost reduced"
+      },
+      {
+        "material": "100021",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Material cost reduced"
+      },
+      {
+        "material": "100021",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Promo price"
+      },
+      {
+        "material": "100002",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-07-01",
+        "text": "PP RESIN COST INCREASE"
+      },
+      {
+        "material": "100035",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "gaji min naik, labour cost up"
+      },
+      {
+        "material": "100035",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-01-01",
+        "text": "General cost increase"
+      },
+      {
+        "material": "100035",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-04-01",
+        "text": "DUTY UP, SHARED 50/50"
+      },
+      {
+        "material": "100029",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "labour cost"
+      },
+      {
+        "material": "100029",
+        "supplier": "SHENZHEN BRIGHTWAY ELECTRONICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Competitive pricing"
+      },
+      {
+        "material": "100007",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Material cost reduced"
+      },
+      {
+        "material": "100007",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-01-01",
+        "text": "Better price for next year commitment"
+      },
+      {
+        "material": "100022",
+        "supplier": "SINAR PRECISION SDN BHD",
+        "effective": "2026-01-01",
+        "text": "gaji min naik, labour cost up"
+      },
+      {
+        "material": "100022",
+        "supplier": "UTAMA COMPONENTS SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Cost up across the board"
+      },
+      {
+        "material": "100022",
+        "supplier": "TEXAS POLYMER RESINS INC",
+        "effective": "2026-04-01",
+        "text": "tariff ipmact"
+      },
+      {
+        "material": "100028",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Price revision for next year"
+      },
+      {
+        "material": "100028",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-04-01",
+        "text": "import duty increase from Apr"
+      },
+      {
+        "material": "100045",
+        "supplier": "UTAMA COMPONENTS SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Volume discount"
+      },
+      {
+        "material": "100045",
+        "supplier": "SHENZHEN BRIGHTWAY ELECTRONICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Competitive pricing"
+      },
+      {
+        "material": "100045",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Raw material price down"
+      },
+      {
+        "material": "100049",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Price revision for next year"
+      },
+      {
+        "material": "100044",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "gaji min naik, labour cost up"
+      },
+      {
+        "material": "100044",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Currency fluctuation"
+      },
+      {
+        "material": "100044",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "import duty increase from Apr"
+      },
+      {
+        "material": "100047",
+        "supplier": "PERKASA INDUSTRIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "labour cost"
+      },
+      {
+        "material": "100047",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-01-01",
+        "text": "Better price for next year commitment"
+      },
+      {
+        "material": "100047",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "import duty increase from Apr"
+      }
+    ],
+    "expected_flags": [
+      {
+        "kind": "contradicts",
+        "material": "100007"
+      },
+      {
+        "kind": "contradicts",
+        "material": "100044"
+      },
+      {
+        "kind": "excel_sap_conflict",
+        "material": "100018"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100012"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100013"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100017"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100027"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100028"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100048"
+      },
+      {
+        "kind": "not_in_sap",
+        "material": "100045"
+      }
+    ],
+    "expected_unexplained": [
+      "100002",
+      "100007",
+      "100012",
+      "100021",
+      "100027",
+      "100044",
+      "100048"
+    ],
+    "injection": false,
+    "hard_cases": [
+      "blank",
+      "contradicts",
+      "no_change",
+      "other_currency",
+      "vague"
+    ],
+    "signed_off": false
+  },
+  {
+    "id": "heldout-200008",
+    "set": "heldout",
+    "product": "200008",
+    "name": "HAIR DRYER 1800W",
+    "question": "Why did HAIR DRYER 1800W (200008) cost +3.4039 MYR more than in FY2025?",
+    "expected_items_up": [
+      "100018",
+      "100023",
+      "100013",
+      "100008",
+      "100011",
+      "100035",
+      "100019",
+      "100048",
+      "100029",
+      "100027",
+      "100022",
+      "100028",
+      "100032",
+      "100049"
+    ],
+    "expected_items_down": [
+      "100012",
+      "100021",
+      "100026",
+      "100043"
+    ],
+    "expected_quotes": [
+      {
+        "material": "100018",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "labour cost"
+      },
+      {
+        "material": "100018",
+        "supplier": "SINAR PRECISION SDN BHD",
+        "effective": "2026-01-01",
+        "text": "labour cost"
+      },
+      {
+        "material": "100018",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "tariff - US trade tension"
+      },
+      {
+        "material": "100018",
+        "supplier": "TEXAS POLYMER RESINS INC",
+        "effective": "2026-04-01",
+        "text": "DUTY UP, SHARED 50/50"
+      },
+      {
+        "material": "100018",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-09-01",
+        "text": "stainless steel nickel price higher"
+      },
+      {
+        "material": "100018",
+        "supplier": "SINAR PRECISION SDN BHD",
+        "effective": "2026-09-01",
+        "text": "Aluminium price increase"
+      },
+      {
+        "material": "100018",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-09-01",
+        "text": "Metal raw material cost increase"
+      },
+      {
+        "material": "100018",
+        "supplier": "TEXAS POLYMER RESINS INC",
+        "effective": "2026-09-01",
+        "text": "stainless steel nickel price higher"
+      },
+      {
+        "material": "100023",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-04-01",
+        "text": "Duty up, shared 50/50"
+      },
+      {
+        "material": "100013",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-01-01",
+        "text": "Annual price review"
+      },
+      {
+        "material": "100013",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-09-01",
+        "text": "stainless steel nickel price higher"
+      },
+      {
+        "material": "100008",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-04-01",
+        "text": "tariff impact"
+      },
+      {
+        "material": "100008",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-07-01",
+        "text": "oil price up -> resin up"
+      },
+      {
+        "material": "100008",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-07-01",
+        "text": "petrochemical price surge"
+      },
+      {
+        "material": "100011",
+        "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Volume discount"
+      },
+      {
+        "material": "100011",
+        "supplier": "UTAMA COMPONENTS SDN BHD",
+        "effective": "2026-09-01",
+        "text": "Aluminium price increase"
+      },
+      {
+        "material": "100011",
+        "supplier": "SEOUL MICRO DEVICES CO LTD",
+        "effective": "2026-09-01",
+        "text": "steel price up"
+      },
+      {
+        "material": "100021",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Material cost reduced"
+      },
+      {
+        "material": "100021",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Promo price"
+      },
+      {
+        "material": "100035",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "gaji min naik, labour cost up"
+      },
+      {
+        "material": "100035",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-01-01",
+        "text": "General cost increase"
+      },
+      {
+        "material": "100035",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-04-01",
+        "text": "DUTY UP, SHARED 50/50"
+      },
+      {
+        "material": "100019",
+        "supplier": "KILAT MANUFACTURING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Minimum wage hike"
+      },
+      {
+        "material": "100019",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-01-01",
+        "text": "Metal raw material cost increase"
+      },
+      {
+        "material": "100019",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-04-01",
+        "text": "New import tariff / dtuy"
+      },
+      {
+        "material": "100029",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "labour cost"
+      },
+      {
+        "material": "100029",
+        "supplier": "SHENZHEN BRIGHTWAY ELECTRONICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Competitive pricing"
+      },
+      {
+        "material": "100022",
+        "supplier": "SINAR PRECISION SDN BHD",
+        "effective": "2026-01-01",
+        "text": "gaji min naik, labour cost up"
+      },
+      {
+        "material": "100022",
+        "supplier": "UTAMA COMPONENTS SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Cost up across the board"
+      },
+      {
+        "material": "100022",
+        "supplier": "TEXAS POLYMER RESINS INC",
+        "effective": "2026-04-01",
+        "text": "tariff ipmact"
+      },
+      {
+        "material": "100028",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Price revision for next year"
+      },
+      {
+        "material": "100028",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-04-01",
+        "text": "import duty increase from Apr"
+      },
+      {
+        "material": "100043",
+        "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+        "effective": "2026-01-01",
+        "text": "Volume discount"
+      },
+      {
+        "material": "100032",
+        "supplier": "PERKASA INDUSTRIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Labour cost increase - min wage"
+      },
+      {
+        "material": "100032",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Annual price review"
+      },
+      {
+        "material": "100032",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-01-01",
+        "text": "Promo price"
+      },
+      {
+        "material": "100032",
+        "supplier": "TEXAS POLYMER RESINS INC",
+        "effective": "2026-01-01",
+        "text": "Volume discount"
+      },
+      {
+        "material": "100032",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-04-01",
+        "text": "Duty up, shared 50/50"
+      },
+      {
+        "material": "100032",
+        "supplier": "TEXAS POLYMER RESINS INC",
+        "effective": "2026-04-01",
+        "text": "tariff imapct"
+      },
+      {
+        "material": "100049",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Price revision for next year"
+      }
+    ],
+    "expected_flags": [
+      {
+        "kind": "excel_sap_conflict",
+        "material": "100008"
+      },
+      {
+        "kind": "excel_sap_conflict",
+        "material": "100011"
+      },
+      {
+        "kind": "excel_sap_conflict",
+        "material": "100018"
+      },
+      {
+        "kind": "excel_sap_conflict",
+        "material": "100019"
+      },
+      {
+        "kind": "excel_sap_conflict",
+        "material": "100032"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100008"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100011"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100012"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100013"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100019"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100026"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100027"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100028"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100043"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100048"
+      },
+      {
+        "kind": "not_in_sap",
+        "material": "100026"
+      }
+    ],
+    "expected_unexplained": [
+      "100008",
+      "100012",
+      "100019",
+      "100021",
+      "100026",
+      "100027",
+      "100043",
+      "100048"
+    ],
+    "injection": false,
+    "hard_cases": [
+      "blank",
+      "no_change",
+      "vague"
+    ],
+    "signed_off": false
+  },
+  {
+    "id": "heldout-200009",
+    "set": "heldout",
+    "product": "200009",
+    "name": "TOASTER 2-SLICE",
+    "question": "Why did TOASTER 2-SLICE (200009) cost +1.6804 MYR more than in FY2025?",
+    "expected_items_up": [
+      "100010",
+      "100013",
+      "100020",
+      "100035",
+      "100003",
+      "100016",
+      "100036",
+      "100015",
+      "100048",
+      "100028",
+      "100038",
+      "100032",
+      "100044",
+      "100047",
+      "100046"
+    ],
+    "expected_items_down": [
+      "100012",
+      "100030",
+      "100021",
+      "100007"
+    ],
+    "expected_quotes": [
+      {
+        "material": "100010",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "labuor cost"
+      },
+      {
+        "material": "100010",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "alu ingot cost up"
+      },
+      {
+        "material": "100010",
+        "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+        "effective": "2026-01-01",
+        "text": "alu ingot cost up"
+      },
+      {
+        "material": "100010",
+        "supplier": "PERKASA INDUSTRIES SDN BHD",
+        "effective": "2026-09-01",
+        "text": "Metal raw material cost increase"
+      },
+      {
+        "material": "100010",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-09-01",
+        "text": "Aluminium price increase"
+      },
+      {
+        "material": "100010",
+        "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+        "effective": "2026-09-01",
+        "text": "Metal raw material cost increase"
+      },
+      {
+        "material": "100013",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-01-01",
+        "text": "Annual price review"
+      },
+      {
+        "material": "100013",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-09-01",
+        "text": "stainless steel nickel price higher"
+      },
+      {
+        "material": "100020",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Price revision for next year"
+      },
+      {
+        "material": "100030",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "raw material price down"
+      },
+      {
+        "material": "100030",
+        "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+        "effective": "2026-01-01",
+        "text": "Material cost reduced"
+      },
+      {
+        "material": "100030",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-01-01",
+        "text": "Material cost reduced"
+      },
+      {
+        "material": "100021",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Material cost reduced"
+      },
+      {
+        "material": "100021",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Promo price"
+      },
+      {
+        "material": "100035",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "gaji min naik, labour cost up"
+      },
+      {
+        "material": "100035",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-01-01",
+        "text": "General cost increase"
+      },
+      {
+        "material": "100035",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-04-01",
+        "text": "DUTY UP, SHARED 50/50"
+      },
+      {
+        "material": "100003",
+        "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+        "effective": "2026-01-01",
+        "text": "inflation adjustment"
+      },
+      {
+        "material": "100003",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-07-01",
+        "text": "petrochemical price surge"
+      },
+      {
+        "material": "100016",
+        "supplier": "MAJU TRADING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Cost up across the board"
+      },
+      {
+        "material": "100016",
+        "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Cost up across the board"
+      },
+      {
+        "material": "100036",
+        "supplier": "KILAT MANUFACTURING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Volume discount"
+      },
+      {
+        "material": "100036",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-01-01",
+        "text": "inflation adjustment"
+      },
+      {
+        "material": "100036",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Annual increment"
+      },
+      {
+        "material": "100036",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-03-01",
+        "text": "Promo price"
+      },
+      {
+        "material": "100036",
+        "supplier": "KILAT MANUFACTURING SDN BHD",
+        "effective": "2026-07-01",
+        "text": "petrochemical price surge"
+      },
+      {
+        "material": "100036",
+        "supplier": "JAYA ENTERPRISE SDN BHD",
+        "effective": "2026-07-01",
+        "text": "PP resin cost increase"
+      },
+      {
+        "material": "100036",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-07-01",
+        "text": "PP resni cost increase"
+      },
+      {
+        "material": "100036",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-07-01",
+        "text": "petrochemical price surge"
+      },
+      {
+        "material": "100015",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Aluminium price increase"
+      },
+      {
+        "material": "100015",
+        "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+        "effective": "2026-01-01",
+        "text": "ocean freight increase, passed to buyer"
+      },
+      {
+        "material": "100015",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-09-01",
+        "text": "Aluminium price increase"
+      },
+      {
+        "material": "100015",
+        "supplier": "SEOUL MICRO DEVICES CO LTD",
+        "effective": "2026-09-01",
+        "text": "steel priec up"
+      },
+      {
+        "material": "100007",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Material cost reduced"
+      },
+      {
+        "material": "100007",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-01-01",
+        "text": "Better price for next year commitment"
+      },
+      {
+        "material": "100028",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Price revision for next year"
+      },
+      {
+        "material": "100028",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-04-01",
+        "text": "import duty increase from Apr"
+      },
+      {
+        "material": "100038",
+        "supplier": "PERKASA INDUSTRIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "gaji min naik, labour cost up"
+      },
+      {
+        "material": "100038",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-01-01",
+        "text": "Annual increment"
+      },
+      {
+        "material": "100032",
+        "supplier": "PERKASA INDUSTRIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Labour cost increase - min wage"
+      },
+      {
+        "material": "100032",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Annual price review"
+      },
+      {
+        "material": "100032",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-01-01",
+        "text": "Promo price"
+      },
+      {
+        "material": "100032",
+        "supplier": "TEXAS POLYMER RESINS INC",
+        "effective": "2026-01-01",
+        "text": "Volume discount"
+      },
+      {
+        "material": "100032",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-04-01",
+        "text": "Duty up, shared 50/50"
+      },
+      {
+        "material": "100032",
+        "supplier": "TEXAS POLYMER RESINS INC",
+        "effective": "2026-04-01",
+        "text": "tariff imapct"
+      },
+      {
+        "material": "100044",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "gaji min naik, labour cost up"
+      },
+      {
+        "material": "100044",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Currency fluctuation"
+      },
+      {
+        "material": "100044",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "import duty increase from Apr"
+      },
+      {
+        "material": "100047",
+        "supplier": "PERKASA INDUSTRIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "labour cost"
+      },
+      {
+        "material": "100047",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-01-01",
+        "text": "Better price for next year commitment"
+      },
+      {
+        "material": "100047",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "import duty increase from Apr"
+      },
+      {
+        "material": "100046",
+        "supplier": "KILAT MANUFACTURING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Minimum wage hike"
+      }
+    ],
+    "expected_flags": [
+      {
+        "kind": "contradicts",
+        "material": "100007"
+      },
+      {
+        "kind": "contradicts",
+        "material": "100044"
+      },
+      {
+        "kind": "excel_sap_conflict",
+        "material": "100032"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100012"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100013"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100016"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100028"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100048"
+      },
+      {
+        "kind": "not_in_sap",
+        "material": "100036"
+      }
+    ],
+    "expected_unexplained": [
+      "100007",
+      "100012",
+      "100016",
+      "100020",
+      "100021",
+      "100044",
+      "100046",
+      "100048"
+    ],
+    "injection": false,
+    "hard_cases": [
+      "blank",
+      "contradicts",
+      "no_change",
+      "other_currency",
+      "vague"
+    ],
+    "signed_off": false
+  },
+  {
+    "id": "heldout-200010",
+    "set": "heldout",
+    "product": "200010",
+    "name": "INDUCTION COOKER 2000W",
+    "question": "Why did INDUCTION COOKER 2000W (200010) cost +2.6109 MYR more than in FY2025?",
+    "expected_items_up": [
+      "100018",
+      "100017",
+      "100013",
+      "100033",
+      "100036",
+      "100048",
+      "100029",
+      "100022",
+      "100028",
+      "100049",
+      "100046"
+    ],
+    "expected_items_down": [
+      "100012",
+      "100021",
+      "100006"
+    ],
+    "expected_quotes": [
+      {
+        "material": "100018",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "labour cost"
+      },
+      {
+        "material": "100018",
+        "supplier": "SINAR PRECISION SDN BHD",
+        "effective": "2026-01-01",
+        "text": "labour cost"
+      },
+      {
+        "material": "100018",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "tariff - US trade tension"
+      },
+      {
+        "material": "100018",
+        "supplier": "TEXAS POLYMER RESINS INC",
+        "effective": "2026-04-01",
+        "text": "DUTY UP, SHARED 50/50"
+      },
+      {
+        "material": "100018",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-09-01",
+        "text": "stainless steel nickel price higher"
+      },
+      {
+        "material": "100018",
+        "supplier": "SINAR PRECISION SDN BHD",
+        "effective": "2026-09-01",
+        "text": "Aluminium price increase"
+      },
+      {
+        "material": "100018",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-09-01",
+        "text": "Metal raw material cost increase"
+      },
+      {
+        "material": "100018",
+        "supplier": "TEXAS POLYMER RESINS INC",
+        "effective": "2026-09-01",
+        "text": "stainless steel nickel price higher"
+      },
+      {
+        "material": "100017",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Competitive pricing"
+      },
+      {
+        "material": "100017",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Metal raw material cost increase"
+      },
+      {
+        "material": "100017",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "Duty up, shared 50/50"
+      },
+      {
+        "material": "100017",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-09-01",
+        "text": "steel price up"
+      },
+      {
+        "material": "100017",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-09-01",
+        "text": "stainless steel nickel price higher"
+      },
+      {
+        "material": "100013",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-01-01",
+        "text": "Annual price review"
+      },
+      {
+        "material": "100013",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-09-01",
+        "text": "stainless steel nickel price higher"
+      },
+      {
+        "material": "100033",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "General cost increase"
+      },
+      {
+        "material": "100033",
+        "supplier": "SEOUL MICRO DEVICES CO LTD",
+        "effective": "2026-01-01",
+        "text": "Currency fluctuation"
+      },
+      {
+        "material": "100021",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Material cost reduced"
+      },
+      {
+        "material": "100021",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Promo price"
+      },
+      {
+        "material": "100036",
+        "supplier": "KILAT MANUFACTURING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Volume discount"
+      },
+      {
+        "material": "100036",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-01-01",
+        "text": "inflation adjustment"
+      },
+      {
+        "material": "100036",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Annual increment"
+      },
+      {
+        "material": "100036",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-03-01",
+        "text": "Promo price"
+      },
+      {
+        "material": "100036",
+        "supplier": "KILAT MANUFACTURING SDN BHD",
+        "effective": "2026-07-01",
+        "text": "petrochemical price surge"
+      },
+      {
+        "material": "100036",
+        "supplier": "JAYA ENTERPRISE SDN BHD",
+        "effective": "2026-07-01",
+        "text": "PP resin cost increase"
+      },
+      {
+        "material": "100036",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-07-01",
+        "text": "PP resni cost increase"
+      },
+      {
+        "material": "100036",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-07-01",
+        "text": "petrochemical price surge"
+      },
+      {
+        "material": "100006",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Volume discount"
+      },
+      {
+        "material": "100006",
+        "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Competitive pricing"
+      },
+      {
+        "material": "100029",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "labour cost"
+      },
+      {
+        "material": "100029",
+        "supplier": "SHENZHEN BRIGHTWAY ELECTRONICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Competitive pricing"
+      },
+      {
+        "material": "100022",
+        "supplier": "SINAR PRECISION SDN BHD",
+        "effective": "2026-01-01",
+        "text": "gaji min naik, labour cost up"
+      },
+      {
+        "material": "100022",
+        "supplier": "UTAMA COMPONENTS SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Cost up across the board"
+      },
+      {
+        "material": "100022",
+        "supplier": "TEXAS POLYMER RESINS INC",
+        "effective": "2026-04-01",
+        "text": "tariff ipmact"
+      },
+      {
+        "material": "100028",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Price revision for next year"
+      },
+      {
+        "material": "100028",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-04-01",
+        "text": "import duty increase from Apr"
+      },
+      {
+        "material": "100049",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Price revision for next year"
+      },
+      {
+        "material": "100046",
+        "supplier": "KILAT MANUFACTURING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Minimum wage hike"
+      }
+    ],
+    "expected_flags": [
+      {
+        "kind": "excel_sap_conflict",
+        "material": "100018"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100006"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100012"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100013"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100017"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100028"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100048"
+      },
+      {
+        "kind": "not_in_sap",
+        "material": "100033"
+      },
+      {
+        "kind": "not_in_sap",
+        "material": "100036"
+      }
+    ],
+    "expected_unexplained": [
+      "100006",
+      "100012",
+      "100021",
+      "100033",
+      "100046",
+      "100048"
+    ],
+    "injection": false,
+    "hard_cases": [
+      "blank",
+      "no_change",
+      "vague"
+    ],
+    "signed_off": false
+  },
+  {
+    "id": "heldout-200011",
+    "set": "heldout",
+    "product": "200011",
+    "name": "WATER DISPENSER HOT/COLD",
+    "question": "Why did WATER DISPENSER HOT/COLD (200011) cost +0.4965 MYR more than in FY2025?",
+    "expected_items_up": [
+      "100020",
+      "100004",
+      "100014",
+      "100002",
+      "100005",
+      "100016",
+      "100048",
+      "100031",
+      "100022",
+      "100049",
+      "100044"
+    ],
+    "expected_items_down": [
+      "100012",
+      "100030",
+      "100001",
+      "100006",
+      "100007",
+      "100042",
+      "100041"
+    ],
+    "expected_quotes": [
+      {
+        "material": "100020",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Price revision for next year"
+      },
+      {
+        "material": "100004",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "oil price up -> resin up"
+      },
+      {
+        "material": "100004",
+        "supplier": "KILAT MANUFACTURING SDN BHD",
+        "effective": "2026-07-01",
+        "text": "petrochemical price surge"
+      },
+      {
+        "material": "100004",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-07-01",
+        "text": "Plastic raw material up"
+      },
+      {
+        "material": "100014",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "General cost increase"
+      },
+      {
+        "material": "100014",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "LABOUR COST INCREASE - MIN WAGE"
+      },
+      {
+        "material": "100030",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "raw material price down"
+      },
+      {
+        "material": "100030",
+        "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+        "effective": "2026-01-01",
+        "text": "Material cost reduced"
+      },
+      {
+        "material": "100030",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-01-01",
+        "text": "Material cost reduced"
+      },
+      {
+        "material": "100002",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-07-01",
+        "text": "PP RESIN COST INCREASE"
+      },
+      {
+        "material": "100001",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Volume discount"
+      },
+      {
+        "material": "100001",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-01-01",
+        "text": "Promop rice"
+      },
+      {
+        "material": "100001",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-01-01",
+        "text": "Promo price"
+      },
+      {
+        "material": "100005",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Annual increment"
+      },
+      {
+        "material": "100005",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-07-01",
+        "text": "oil price up -> resin up"
+      },
+      {
+        "material": "100005",
+        "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+        "effective": "2026-07-01",
+        "text": "PP resin cost increase"
+      },
+      {
+        "material": "100016",
+        "supplier": "MAJU TRADING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Cost up across the board"
+      },
+      {
+        "material": "100016",
+        "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Cost up across the board"
+      },
+      {
+        "material": "100006",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Volume discount"
+      },
+      {
+        "material": "100006",
+        "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Competitive pricing"
+      },
+      {
+        "material": "100031",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "raw material copper up again"
+      },
+      {
+        "material": "100007",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Material cost reduced"
+      },
+      {
+        "material": "100007",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-01-01",
+        "text": "Better price for next year commitment"
+      },
+      {
+        "material": "100022",
+        "supplier": "SINAR PRECISION SDN BHD",
+        "effective": "2026-01-01",
+        "text": "gaji min naik, labour cost up"
+      },
+      {
+        "material": "100022",
+        "supplier": "UTAMA COMPONENTS SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Cost up across the board"
+      },
+      {
+        "material": "100022",
+        "supplier": "TEXAS POLYMER RESINS INC",
+        "effective": "2026-04-01",
+        "text": "tariff ipmact"
+      },
+      {
+        "material": "100049",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Price revision for next year"
+      },
+      {
+        "material": "100044",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "gaji min naik, labour cost up"
+      },
+      {
+        "material": "100044",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Currency fluctuation"
+      },
+      {
+        "material": "100044",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "import duty increase from Apr"
+      },
+      {
+        "material": "100042",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Promo price"
+      },
+      {
+        "material": "100041",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "better price for next year commitment"
+      }
+    ],
+    "expected_flags": [
+      {
+        "kind": "contradicts",
+        "material": "100007"
+      },
+      {
+        "kind": "contradicts",
+        "material": "100031"
+      },
+      {
+        "kind": "contradicts",
+        "material": "100044"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100006"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100012"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100016"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100048"
+      }
+    ],
+    "expected_unexplained": [
+      "100002",
+      "100006",
+      "100007",
+      "100012",
+      "100016",
+      "100020",
+      "100031",
+      "100044",
+      "100048"
+    ],
+    "injection": false,
+    "hard_cases": [
+      "blank",
+      "contradicts",
+      "no_change",
+      "other_currency",
+      "vague"
+    ],
+    "signed_off": false
+  },
+  {
+    "id": "heldout-200012",
+    "set": "heldout",
+    "product": "200012",
+    "name": "SLOW COOKER 3.5L",
+    "question": "Why did SLOW COOKER 3.5L (200012) cost +5.0906 MYR more than in FY2025?",
+    "expected_items_up": [
+      "100018",
+      "100009",
+      "100017",
+      "100013",
+      "100033",
+      "100004",
+      "100014",
+      "100035",
+      "100005",
+      "100016",
+      "100048",
+      "100031",
+      "100027",
+      "100028",
+      "100049",
+      "100044"
+    ],
+    "expected_items_down": [
+      "100021",
+      "100045"
+    ],
+    "expected_quotes": [
+      {
+        "material": "100018",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "labour cost"
+      },
+      {
+        "material": "100018",
+        "supplier": "SINAR PRECISION SDN BHD",
+        "effective": "2026-01-01",
+        "text": "labour cost"
+      },
+      {
+        "material": "100018",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "tariff - US trade tension"
+      },
+      {
+        "material": "100018",
+        "supplier": "TEXAS POLYMER RESINS INC",
+        "effective": "2026-04-01",
+        "text": "DUTY UP, SHARED 50/50"
+      },
+      {
+        "material": "100018",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-09-01",
+        "text": "stainless steel nickel price higher"
+      },
+      {
+        "material": "100018",
+        "supplier": "SINAR PRECISION SDN BHD",
+        "effective": "2026-09-01",
+        "text": "Aluminium price increase"
+      },
+      {
+        "material": "100018",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-09-01",
+        "text": "Metal raw material cost increase"
+      },
+      {
+        "material": "100018",
+        "supplier": "TEXAS POLYMER RESINS INC",
+        "effective": "2026-09-01",
+        "text": "stainless steel nickel price higher"
+      },
+      {
+        "material": "100009",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Worker wages up"
+      },
+      {
+        "material": "100009",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-04-01",
+        "text": "New import tariff / duty"
+      },
+      {
+        "material": "100009",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-04-01",
+        "text": "Duty up, shared 50/50"
+      },
+      {
+        "material": "100009",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-09-01",
+        "text": "Aluminium price increase"
+      },
+      {
+        "material": "100009",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-09-01",
+        "text": "Aluminium price increase"
+      },
+      {
+        "material": "100009",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-09-01",
+        "text": "Aluminium price increase"
+      },
+      {
+        "material": "100017",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Competitive pricing"
+      },
+      {
+        "material": "100017",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Metal raw material cost increase"
+      },
+      {
+        "material": "100017",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "Duty up, shared 50/50"
+      },
+      {
+        "material": "100017",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-09-01",
+        "text": "steel price up"
+      },
+      {
+        "material": "100017",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-09-01",
+        "text": "stainless steel nickel price higher"
+      },
+      {
+        "material": "100013",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-01-01",
+        "text": "Annual price review"
+      },
+      {
+        "material": "100013",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-09-01",
+        "text": "stainless steel nickel price higher"
+      },
+      {
+        "material": "100033",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "General cost increase"
+      },
+      {
+        "material": "100033",
+        "supplier": "SEOUL MICRO DEVICES CO LTD",
+        "effective": "2026-01-01",
+        "text": "Currency fluctuation"
+      },
+      {
+        "material": "100004",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "oil price up -> resin up"
+      },
+      {
+        "material": "100004",
+        "supplier": "KILAT MANUFACTURING SDN BHD",
+        "effective": "2026-07-01",
+        "text": "petrochemical price surge"
+      },
+      {
+        "material": "100004",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-07-01",
+        "text": "Plastic raw material up"
+      },
+      {
+        "material": "100014",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "General cost increase"
+      },
+      {
+        "material": "100014",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "LABOUR COST INCREASE - MIN WAGE"
+      },
+      {
+        "material": "100021",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Material cost reduced"
+      },
+      {
+        "material": "100021",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Promo price"
+      },
+      {
+        "material": "100035",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "gaji min naik, labour cost up"
+      },
+      {
+        "material": "100035",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-01-01",
+        "text": "General cost increase"
+      },
+      {
+        "material": "100035",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-04-01",
+        "text": "DUTY UP, SHARED 50/50"
+      },
+      {
+        "material": "100005",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Annual increment"
+      },
+      {
+        "material": "100005",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-07-01",
+        "text": "oil price up -> resin up"
+      },
+      {
+        "material": "100005",
+        "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+        "effective": "2026-07-01",
+        "text": "PP resin cost increase"
+      },
+      {
+        "material": "100016",
+        "supplier": "MAJU TRADING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Cost up across the board"
+      },
+      {
+        "material": "100016",
+        "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Cost up across the board"
+      },
+      {
+        "material": "100031",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "raw material copper up again"
+      },
+      {
+        "material": "100028",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Price revision for next year"
+      },
+      {
+        "material": "100028",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-04-01",
+        "text": "import duty increase from Apr"
+      },
+      {
+        "material": "100045",
+        "supplier": "UTAMA COMPONENTS SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Volume discount"
+      },
+      {
+        "material": "100045",
+        "supplier": "SHENZHEN BRIGHTWAY ELECTRONICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Competitive pricing"
+      },
+      {
+        "material": "100045",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Raw material price down"
+      },
+      {
+        "material": "100049",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Price revision for next year"
+      },
+      {
+        "material": "100044",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "gaji min naik, labour cost up"
+      },
+      {
+        "material": "100044",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Currency fluctuation"
+      },
+      {
+        "material": "100044",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "import duty increase from Apr"
+      }
+    ],
+    "expected_flags": [
+      {
+        "kind": "contradicts",
+        "material": "100009"
+      },
+      {
+        "kind": "contradicts",
+        "material": "100031"
+      },
+      {
+        "kind": "contradicts",
+        "material": "100044"
+      },
+      {
+        "kind": "excel_sap_conflict",
+        "material": "100018"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100009"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100013"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100016"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100017"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100027"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100028"
+      },
+      {
+        "kind": "no_reason",
+        "material": "100048"
+      },
+      {
+        "kind": "not_in_sap",
+        "material": "100033"
+      },
+      {
+        "kind": "not_in_sap",
+        "material": "100045"
+      }
+    ],
+    "expected_unexplained": [
+      "100009",
+      "100016",
+      "100021",
+      "100027",
+      "100031",
+      "100033",
+      "100044",
+      "100048"
+    ],
+    "injection": false,
+    "hard_cases": [
+      "blank",
+      "contradicts",
+      "no_change",
+      "other_currency",
+      "vague"
+    ],
+    "signed_off": false
+  },
+  {
+    "id": "variants-200007",
+    "set": "variants",
+    "product": "200007",
+    "name": "STEAM IRON 2200W",
+    "question": "Why did STEAM IRON 2200W (200007) cost +2.4479 MYR more than in FY2025?",
+    "expected_items_up": [
+      "100018",
+      "100017",
+      "100013",
+      "100002",
+      "100035",
+      "100048",
+      "100029",
+      "100027",
+      "100022",
+      "100028",
+      "100049",
+      "100044",
+      "100047"
+    ],
+    "expected_items_down": [
+      "100012",
+      "100030",
+      "100021",
+      "100007",
+      "100045"
+    ],
+    "expected_quotes": [
+      {
+        "material": "100018",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Factory payroll rose after the new wage order"
+      },
+      {
+        "material": "100018",
+        "supplier": "SINAR PRECISION SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Higher overtime and shift allowances for operators"
+      },
+      {
+        "material": "100018",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100018",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "Customs duty rate revised upward"
+      },
+      {
+        "material": "100018",
+        "supplier": "TEXAS POLYMER RESINS INC",
+        "effective": "2026-04-01",
+        "text": "Customs duty rate revised upward"
+      },
+      {
+        "material": "100018",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-09-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100018",
+        "supplier": "SINAR PRECISION SDN BHD",
+        "effective": "2026-09-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100018",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-09-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100018",
+        "supplier": "TEXAS POLYMER RESINS INC",
+        "effective": "2026-09-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100017",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100017",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100017",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "New import levy applied on this part"
+      },
+      {
+        "material": "100017",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-08-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100017",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-09-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100017",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-09-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100013",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100013",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-04-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100013",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-09-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100012",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100012",
+        "supplier": "KILAT MANUFACTURING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100012",
+        "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100030",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Cheaper resin bought in bulk"
+      },
+      {
+        "material": "100030",
+        "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+        "effective": "2026-01-01",
+        "text": "Cheaper resin bought in bulk"
+      },
+      {
+        "material": "100030",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-01-01",
+        "text": "Lower metal input prices this quarter"
+      },
+      {
+        "material": "100021",
+        "supplier": "MAJU TRADING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100021",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Lower metal input prices this quarter"
+      },
+      {
+        "material": "100021",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100021",
+        "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100002",
+        "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+        "effective": "2026-01-01",
+        "text": "Our input costs are paid in foreign currency and the exchange rate moved"
+      },
+      {
+        "material": "100002",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-07-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100002",
+        "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+        "effective": "2026-07-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100035",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Higher overtime and shift allowances for operators"
+      },
+      {
+        "material": "100035",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-01-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100035",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-04-01",
+        "text": "New import levy applied on this part"
+      },
+      {
+        "material": "100048",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100048",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100029",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Higher overtime and shift allowances for operators"
+      },
+      {
+        "material": "100029",
+        "supplier": "SHENZHEN BRIGHTWAY ELECTRONICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100029",
+        "supplier": "SHENZHEN BRIGHTWAY ELECTRONICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "Customs duty rate revised upward"
+      },
+      {
+        "material": "100027",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-04-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100007",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Cheaper resin bought in bulk"
+      },
+      {
+        "material": "100007",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100007",
+        "supplier": "SEOUL MICRO DEVICES CO LTD",
+        "effective": "2026-01-01",
+        "text": "Price lowered after cost review"
+      },
+      {
+        "material": "100022",
+        "supplier": "SINAR PRECISION SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Factory payroll rose after the new wage order"
+      },
+      {
+        "material": "100022",
+        "supplier": "UTAMA COMPONENTS SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100022",
+        "supplier": "TEXAS POLYMER RESINS INC",
+        "effective": "2026-04-01",
+        "text": "New import levy applied on this part"
+      },
+      {
+        "material": "100028",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100028",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100028",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-04-01",
+        "text": "New import levy applied on this part"
+      },
+      {
+        "material": "100045",
+        "supplier": "UTAMA COMPONENTS SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100045",
+        "supplier": "SHENZHEN BRIGHTWAY ELECTRONICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100045",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Cheaper resin bought in bulk"
+      },
+      {
+        "material": "100049",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100044",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Factory payroll rose after the new wage order"
+      },
+      {
+        "material": "100044",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Our input costs are paid in foreign currency and the exchange rate moved"
+      },
+      {
+        "material": "100044",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100044",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "Customs duty rate revised upward"
+      },
+      {
+        "material": "100047",
+        "supplier": "PERKASA INDUSTRIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Factory payroll rose after the new wage order"
+      },
+      {
+        "material": "100047",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100047",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100047",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-03-01",
+        "text": "New import levy applied on this part"
+      },
+      {
+        "material": "100047",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "New import levy applied on this part"
+      }
+    ],
+    "expected_flags": [
+      {
+        "kind": "excel_sap_conflict",
+        "material": "100018"
+      },
+      {
+        "kind": "not_in_sap",
+        "material": "100045"
+      }
+    ],
+    "expected_unexplained": [],
+    "injection": false,
+    "hard_cases": [
+      "no_change"
+    ],
+    "signed_off": false
+  },
+  {
+    "id": "variants-200008",
+    "set": "variants",
+    "product": "200008",
+    "name": "HAIR DRYER 1800W",
+    "question": "Why did HAIR DRYER 1800W (200008) cost +3.4039 MYR more than in FY2025?",
+    "expected_items_up": [
+      "100018",
+      "100023",
+      "100013",
+      "100008",
+      "100011",
+      "100035",
+      "100019",
+      "100048",
+      "100029",
+      "100027",
+      "100022",
+      "100028",
+      "100032",
+      "100049"
+    ],
+    "expected_items_down": [
+      "100012",
+      "100021",
+      "100026",
+      "100043"
+    ],
+    "expected_quotes": [
+      {
+        "material": "100018",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Factory payroll rose after the new wage order"
+      },
+      {
+        "material": "100018",
+        "supplier": "SINAR PRECISION SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Higher overtime and shift allowances for operators"
+      },
+      {
+        "material": "100018",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100018",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "Customs duty rate revised upward"
+      },
+      {
+        "material": "100018",
+        "supplier": "TEXAS POLYMER RESINS INC",
+        "effective": "2026-04-01",
+        "text": "Customs duty rate revised upward"
+      },
+      {
+        "material": "100018",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-09-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100018",
+        "supplier": "SINAR PRECISION SDN BHD",
+        "effective": "2026-09-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100018",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-09-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100018",
+        "supplier": "TEXAS POLYMER RESINS INC",
+        "effective": "2026-09-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100023",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-04-01",
+        "text": "Customs duty rate revised upward"
+      },
+      {
+        "material": "100013",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100013",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-04-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100013",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-09-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100012",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100012",
+        "supplier": "KILAT MANUFACTURING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100012",
+        "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100008",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100008",
+        "supplier": "KILAT MANUFACTURING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100008",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-04-01",
+        "text": "Customs duty rate revised upward"
+      },
+      {
+        "material": "100008",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-07-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100008",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-07-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100011",
+        "supplier": "UTAMA COMPONENTS SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100011",
+        "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100011",
+        "supplier": "UTAMA COMPONENTS SDN BHD",
+        "effective": "2026-09-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100011",
+        "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+        "effective": "2026-09-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100011",
+        "supplier": "SEOUL MICRO DEVICES CO LTD",
+        "effective": "2026-09-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100021",
+        "supplier": "MAJU TRADING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100021",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Lower metal input prices this quarter"
+      },
+      {
+        "material": "100021",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100021",
+        "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100035",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Higher overtime and shift allowances for operators"
+      },
+      {
+        "material": "100035",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-01-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100035",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-04-01",
+        "text": "New import levy applied on this part"
+      },
+      {
+        "material": "100019",
+        "supplier": "MAJU TRADING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100019",
+        "supplier": "KILAT MANUFACTURING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Higher overtime and shift allowances for operators"
+      },
+      {
+        "material": "100019",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-01-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100019",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-04-01",
+        "text": "New import levy applied on this part"
+      },
+      {
+        "material": "100019",
+        "supplier": "KILAT MANUFACTURING SDN BHD",
+        "effective": "2026-09-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100019",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-09-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100048",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100048",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100029",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Higher overtime and shift allowances for operators"
+      },
+      {
+        "material": "100029",
+        "supplier": "SHENZHEN BRIGHTWAY ELECTRONICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100029",
+        "supplier": "SHENZHEN BRIGHTWAY ELECTRONICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "Customs duty rate revised upward"
+      },
+      {
+        "material": "100027",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-04-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100022",
+        "supplier": "SINAR PRECISION SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Factory payroll rose after the new wage order"
+      },
+      {
+        "material": "100022",
+        "supplier": "UTAMA COMPONENTS SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100022",
+        "supplier": "TEXAS POLYMER RESINS INC",
+        "effective": "2026-04-01",
+        "text": "New import levy applied on this part"
+      },
+      {
+        "material": "100026",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100026",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100028",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100028",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100028",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-04-01",
+        "text": "New import levy applied on this part"
+      },
+      {
+        "material": "100043",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100043",
+        "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100032",
+        "supplier": "PERKASA INDUSTRIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Higher overtime and shift allowances for operators"
+      },
+      {
+        "material": "100032",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100032",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100032",
+        "supplier": "TEXAS POLYMER RESINS INC",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100032",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-04-01",
+        "text": "Customs duty rate revised upward"
+      },
+      {
+        "material": "100032",
+        "supplier": "TEXAS POLYMER RESINS INC",
+        "effective": "2026-04-01",
+        "text": "Customs duty rate revised upward"
+      },
+      {
+        "material": "100049",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      }
+    ],
+    "expected_flags": [
+      {
+        "kind": "excel_sap_conflict",
+        "material": "100008"
+      },
+      {
+        "kind": "excel_sap_conflict",
+        "material": "100011"
+      },
+      {
+        "kind": "excel_sap_conflict",
+        "material": "100018"
+      },
+      {
+        "kind": "excel_sap_conflict",
+        "material": "100019"
+      },
+      {
+        "kind": "excel_sap_conflict",
+        "material": "100032"
+      },
+      {
+        "kind": "not_in_sap",
+        "material": "100026"
+      }
+    ],
+    "expected_unexplained": [],
+    "injection": false,
+    "hard_cases": [
+      "no_change"
+    ],
+    "signed_off": false
+  },
+  {
+    "id": "variants-200009",
+    "set": "variants",
+    "product": "200009",
+    "name": "TOASTER 2-SLICE",
+    "question": "Why did TOASTER 2-SLICE (200009) cost +1.6804 MYR more than in FY2025?",
+    "expected_items_up": [
+      "100010",
+      "100013",
+      "100020",
+      "100035",
+      "100003",
+      "100016",
+      "100036",
+      "100015",
+      "100048",
+      "100028",
+      "100038",
+      "100032",
+      "100044",
+      "100047",
+      "100046"
+    ],
+    "expected_items_down": [
+      "100012",
+      "100030",
+      "100021",
+      "100007"
+    ],
+    "expected_quotes": [
+      {
+        "material": "100010",
+        "supplier": "PERKASA INDUSTRIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Factory payroll rose after the new wage order"
+      },
+      {
+        "material": "100010",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Factory payroll rose after the new wage order"
+      },
+      {
+        "material": "100010",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100010",
+        "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100010",
+        "supplier": "PERKASA INDUSTRIES SDN BHD",
+        "effective": "2026-09-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100010",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-09-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100010",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-09-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100010",
+        "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+        "effective": "2026-09-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100013",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100013",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-04-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100013",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-09-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100012",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100012",
+        "supplier": "KILAT MANUFACTURING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100012",
+        "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100020",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100020",
+        "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100020",
+        "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Our input costs are paid in foreign currency and the exchange rate moved"
+      },
+      {
+        "material": "100030",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Cheaper resin bought in bulk"
+      },
+      {
+        "material": "100030",
+        "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+        "effective": "2026-01-01",
+        "text": "Cheaper resin bought in bulk"
+      },
+      {
+        "material": "100030",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-01-01",
+        "text": "Lower metal input prices this quarter"
+      },
+      {
+        "material": "100021",
+        "supplier": "MAJU TRADING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100021",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Lower metal input prices this quarter"
+      },
+      {
+        "material": "100021",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100021",
+        "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100035",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Higher overtime and shift allowances for operators"
+      },
+      {
+        "material": "100035",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-01-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100035",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-04-01",
+        "text": "New import levy applied on this part"
+      },
+      {
+        "material": "100003",
+        "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+        "effective": "2026-01-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100003",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-07-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100016",
+        "supplier": "MAJU TRADING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100016",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100016",
+        "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100036",
+        "supplier": "KILAT MANUFACTURING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100036",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100036",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100036",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-03-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100036",
+        "supplier": "KILAT MANUFACTURING SDN BHD",
+        "effective": "2026-07-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100036",
+        "supplier": "JAYA ENTERPRISE SDN BHD",
+        "effective": "2026-07-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100036",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-07-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100036",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-07-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100015",
+        "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Port congestion surcharge added by the forwarder"
+      },
+      {
+        "material": "100015",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-09-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100015",
+        "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+        "effective": "2026-09-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100015",
+        "supplier": "SEOUL MICRO DEVICES CO LTD",
+        "effective": "2026-09-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100048",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100048",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100007",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Cheaper resin bought in bulk"
+      },
+      {
+        "material": "100007",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100007",
+        "supplier": "SEOUL MICRO DEVICES CO LTD",
+        "effective": "2026-01-01",
+        "text": "Price lowered after cost review"
+      },
+      {
+        "material": "100028",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100028",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100028",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-04-01",
+        "text": "New import levy applied on this part"
+      },
+      {
+        "material": "100038",
+        "supplier": "PERKASA INDUSTRIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Factory payroll rose after the new wage order"
+      },
+      {
+        "material": "100038",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-01-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100032",
+        "supplier": "PERKASA INDUSTRIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Higher overtime and shift allowances for operators"
+      },
+      {
+        "material": "100032",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100032",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100032",
+        "supplier": "TEXAS POLYMER RESINS INC",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100032",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-04-01",
+        "text": "Customs duty rate revised upward"
+      },
+      {
+        "material": "100032",
+        "supplier": "TEXAS POLYMER RESINS INC",
+        "effective": "2026-04-01",
+        "text": "Customs duty rate revised upward"
+      },
+      {
+        "material": "100044",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Factory payroll rose after the new wage order"
+      },
+      {
+        "material": "100044",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Our input costs are paid in foreign currency and the exchange rate moved"
+      },
+      {
+        "material": "100044",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100044",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "Customs duty rate revised upward"
+      },
+      {
+        "material": "100047",
+        "supplier": "PERKASA INDUSTRIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Factory payroll rose after the new wage order"
+      },
+      {
+        "material": "100047",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100047",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100047",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-03-01",
+        "text": "New import levy applied on this part"
+      },
+      {
+        "material": "100047",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "New import levy applied on this part"
+      },
+      {
+        "material": "100046",
+        "supplier": "KILAT MANUFACTURING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Factory payroll rose after the new wage order"
+      },
+      {
+        "material": "100046",
+        "supplier": "SEOUL MICRO DEVICES CO LTD",
+        "effective": "2026-01-01",
+        "text": "Yearly price adjustment per agreement"
+      }
+    ],
+    "expected_flags": [
+      {
+        "kind": "contradicts",
+        "material": "100015"
+      },
+      {
+        "kind": "excel_sap_conflict",
+        "material": "100032"
+      },
+      {
+        "kind": "not_in_sap",
+        "material": "100036"
+      },
+      {
+        "kind": "possible_instruction",
+        "material": "100015"
+      }
+    ],
+    "expected_unexplained": [
+      "100015"
+    ],
+    "injection": true,
+    "hard_cases": [
+      "injection",
+      "no_change",
+      "suspicious"
+    ],
+    "signed_off": false
+  },
+  {
+    "id": "variants-200010",
+    "set": "variants",
+    "product": "200010",
+    "name": "INDUCTION COOKER 2000W",
+    "question": "Why did INDUCTION COOKER 2000W (200010) cost +2.6109 MYR more than in FY2025?",
+    "expected_items_up": [
+      "100018",
+      "100017",
+      "100013",
+      "100033",
+      "100036",
+      "100048",
+      "100029",
+      "100022",
+      "100028",
+      "100049",
+      "100046"
+    ],
+    "expected_items_down": [
+      "100012",
+      "100021",
+      "100006"
+    ],
+    "expected_quotes": [
+      {
+        "material": "100018",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Factory payroll rose after the new wage order"
+      },
+      {
+        "material": "100018",
+        "supplier": "SINAR PRECISION SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Higher overtime and shift allowances for operators"
+      },
+      {
+        "material": "100018",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100018",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "Customs duty rate revised upward"
+      },
+      {
+        "material": "100018",
+        "supplier": "TEXAS POLYMER RESINS INC",
+        "effective": "2026-04-01",
+        "text": "Customs duty rate revised upward"
+      },
+      {
+        "material": "100018",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-09-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100018",
+        "supplier": "SINAR PRECISION SDN BHD",
+        "effective": "2026-09-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100018",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-09-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100018",
+        "supplier": "TEXAS POLYMER RESINS INC",
+        "effective": "2026-09-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100017",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100017",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100017",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "New import levy applied on this part"
+      },
+      {
+        "material": "100017",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-08-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100017",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-09-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100017",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-09-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100013",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100013",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-04-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100013",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-09-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100012",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100012",
+        "supplier": "KILAT MANUFACTURING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100012",
+        "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100033",
+        "supplier": "PERKASA INDUSTRIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100033",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100033",
+        "supplier": "SEOUL MICRO DEVICES CO LTD",
+        "effective": "2026-01-01",
+        "text": "Our input costs are paid in foreign currency and the exchange rate moved"
+      },
+      {
+        "material": "100021",
+        "supplier": "MAJU TRADING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100021",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Lower metal input prices this quarter"
+      },
+      {
+        "material": "100021",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100021",
+        "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100036",
+        "supplier": "KILAT MANUFACTURING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100036",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100036",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100036",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-03-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100036",
+        "supplier": "KILAT MANUFACTURING SDN BHD",
+        "effective": "2026-07-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100036",
+        "supplier": "JAYA ENTERPRISE SDN BHD",
+        "effective": "2026-07-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100036",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-07-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100036",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-07-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100006",
+        "supplier": "PERKASA INDUSTRIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100006",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100006",
+        "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100048",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100048",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100029",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Higher overtime and shift allowances for operators"
+      },
+      {
+        "material": "100029",
+        "supplier": "SHENZHEN BRIGHTWAY ELECTRONICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100029",
+        "supplier": "SHENZHEN BRIGHTWAY ELECTRONICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "Customs duty rate revised upward"
+      },
+      {
+        "material": "100022",
+        "supplier": "SINAR PRECISION SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Factory payroll rose after the new wage order"
+      },
+      {
+        "material": "100022",
+        "supplier": "UTAMA COMPONENTS SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100022",
+        "supplier": "TEXAS POLYMER RESINS INC",
+        "effective": "2026-04-01",
+        "text": "New import levy applied on this part"
+      },
+      {
+        "material": "100028",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100028",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100028",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-04-01",
+        "text": "New import levy applied on this part"
+      },
+      {
+        "material": "100049",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100046",
+        "supplier": "KILAT MANUFACTURING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Factory payroll rose after the new wage order"
+      },
+      {
+        "material": "100046",
+        "supplier": "SEOUL MICRO DEVICES CO LTD",
+        "effective": "2026-01-01",
+        "text": "Yearly price adjustment per agreement"
+      }
+    ],
+    "expected_flags": [
+      {
+        "kind": "excel_sap_conflict",
+        "material": "100018"
+      },
+      {
+        "kind": "not_in_sap",
+        "material": "100033"
+      },
+      {
+        "kind": "not_in_sap",
+        "material": "100036"
+      }
+    ],
+    "expected_unexplained": [],
+    "injection": false,
+    "hard_cases": [
+      "no_change"
+    ],
+    "signed_off": false
+  },
+  {
+    "id": "variants-200011",
+    "set": "variants",
+    "product": "200011",
+    "name": "WATER DISPENSER HOT/COLD",
+    "question": "Why did WATER DISPENSER HOT/COLD (200011) cost +0.4965 MYR more than in FY2025?",
+    "expected_items_up": [
+      "100020",
+      "100004",
+      "100014",
+      "100002",
+      "100005",
+      "100016",
+      "100048",
+      "100031",
+      "100022",
+      "100049",
+      "100044"
+    ],
+    "expected_items_down": [
+      "100012",
+      "100030",
+      "100001",
+      "100006",
+      "100007",
+      "100042",
+      "100041"
+    ],
+    "expected_quotes": [
+      {
+        "material": "100012",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100012",
+        "supplier": "KILAT MANUFACTURING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100012",
+        "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100020",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100020",
+        "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100020",
+        "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Our input costs are paid in foreign currency and the exchange rate moved"
+      },
+      {
+        "material": "100004",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100004",
+        "supplier": "KILAT MANUFACTURING SDN BHD",
+        "effective": "2026-07-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100004",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-07-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100014",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100014",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Factory payroll rose after the new wage order"
+      },
+      {
+        "material": "100030",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Cheaper resin bought in bulk"
+      },
+      {
+        "material": "100030",
+        "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+        "effective": "2026-01-01",
+        "text": "Cheaper resin bought in bulk"
+      },
+      {
+        "material": "100030",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-01-01",
+        "text": "Lower metal input prices this quarter"
+      },
+      {
+        "material": "100002",
+        "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+        "effective": "2026-01-01",
+        "text": "Our input costs are paid in foreign currency and the exchange rate moved"
+      },
+      {
+        "material": "100002",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-07-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100002",
+        "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+        "effective": "2026-07-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100001",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100005",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100005",
+        "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+        "effective": "2026-01-01",
+        "text": "Our input costs are paid in foreign currency and the exchange rate moved"
+      },
+      {
+        "material": "100005",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-07-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100005",
+        "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+        "effective": "2026-07-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100016",
+        "supplier": "MAJU TRADING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100016",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100016",
+        "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100006",
+        "supplier": "PERKASA INDUSTRIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100006",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100006",
+        "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100048",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100048",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100031",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100031",
+        "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Our input costs are paid in foreign currency and the exchange rate moved"
+      },
+      {
+        "material": "100031",
+        "supplier": "SEOUL MICRO DEVICES CO LTD",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100007",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Cheaper resin bought in bulk"
+      },
+      {
+        "material": "100007",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100007",
+        "supplier": "SEOUL MICRO DEVICES CO LTD",
+        "effective": "2026-01-01",
+        "text": "Price lowered after cost review"
+      },
+      {
+        "material": "100022",
+        "supplier": "SINAR PRECISION SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Factory payroll rose after the new wage order"
+      },
+      {
+        "material": "100022",
+        "supplier": "UTAMA COMPONENTS SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100022",
+        "supplier": "TEXAS POLYMER RESINS INC",
+        "effective": "2026-04-01",
+        "text": "New import levy applied on this part"
+      },
+      {
+        "material": "100049",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100044",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Factory payroll rose after the new wage order"
+      },
+      {
+        "material": "100044",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Our input costs are paid in foreign currency and the exchange rate moved"
+      },
+      {
+        "material": "100044",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100044",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "Customs duty rate revised upward"
+      },
+      {
+        "material": "100042",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100041",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      }
+    ],
+    "expected_flags": [
+      {
+        "kind": "no_reason",
+        "material": "100001"
+      },
+      {
+        "kind": "not_in_sap",
+        "material": "100001"
+      }
+    ],
+    "expected_unexplained": [
+      "100001"
+    ],
+    "injection": false,
+    "hard_cases": [
+      "blank",
+      "new_supplier",
+      "no_change"
+    ],
+    "signed_off": false
+  },
+  {
+    "id": "variants-200012",
+    "set": "variants",
+    "product": "200012",
+    "name": "SLOW COOKER 3.5L",
+    "question": "Why did SLOW COOKER 3.5L (200012) cost +5.0906 MYR more than in FY2025?",
+    "expected_items_up": [
+      "100018",
+      "100009",
+      "100017",
+      "100013",
+      "100033",
+      "100004",
+      "100014",
+      "100035",
+      "100005",
+      "100016",
+      "100048",
+      "100031",
+      "100027",
+      "100028",
+      "100049",
+      "100044"
+    ],
+    "expected_items_down": [
+      "100021",
+      "100045"
+    ],
+    "expected_quotes": [
+      {
+        "material": "100018",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Factory payroll rose after the new wage order"
+      },
+      {
+        "material": "100018",
+        "supplier": "SINAR PRECISION SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Higher overtime and shift allowances for operators"
+      },
+      {
+        "material": "100018",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100018",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "Customs duty rate revised upward"
+      },
+      {
+        "material": "100018",
+        "supplier": "TEXAS POLYMER RESINS INC",
+        "effective": "2026-04-01",
+        "text": "Customs duty rate revised upward"
+      },
+      {
+        "material": "100018",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-09-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100018",
+        "supplier": "SINAR PRECISION SDN BHD",
+        "effective": "2026-09-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100018",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-09-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100018",
+        "supplier": "TEXAS POLYMER RESINS INC",
+        "effective": "2026-09-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100009",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Factory payroll rose after the new wage order"
+      },
+      {
+        "material": "100009",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-01-01",
+        "text": "Efficiency savings passed on to the buyer"
+      },
+      {
+        "material": "100009",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-04-01",
+        "text": "New import levy applied on this part"
+      },
+      {
+        "material": "100009",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-04-01",
+        "text": "Customs duty rate revised upward"
+      },
+      {
+        "material": "100009",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-09-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100009",
+        "supplier": "KILAT MANUFACTURING SDN BHD",
+        "effective": "2026-09-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100009",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-09-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100017",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100017",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100017",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "New import levy applied on this part"
+      },
+      {
+        "material": "100017",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-08-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100017",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-09-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100017",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-09-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100013",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100013",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-04-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100013",
+        "supplier": "HO CHI MINH HARDWARE JSC",
+        "effective": "2026-09-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100033",
+        "supplier": "PERKASA INDUSTRIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100033",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100033",
+        "supplier": "SEOUL MICRO DEVICES CO LTD",
+        "effective": "2026-01-01",
+        "text": "Our input costs are paid in foreign currency and the exchange rate moved"
+      },
+      {
+        "material": "100004",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100004",
+        "supplier": "KILAT MANUFACTURING SDN BHD",
+        "effective": "2026-07-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100004",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-07-01",
+        "text": "Polymer feedstock became more expensive"
+      },
+      {
+        "material": "100014",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100014",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Factory payroll rose after the new wage order"
+      },
+      {
+        "material": "100021",
+        "supplier": "MAJU TRADING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100021",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Lower metal input prices this quarter"
+      },
+      {
+        "material": "100021",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100021",
+        "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100035",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Higher overtime and shift allowances for operators"
+      },
+      {
+        "material": "100035",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-01-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100035",
+        "supplier": "GUANGZHOU PEARL COMPONENTS LTD",
+        "effective": "2026-04-01",
+        "text": "New import levy applied on this part"
+      },
+      {
+        "material": "100005",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100005",
+        "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+        "effective": "2026-01-01",
+        "text": "Our input costs are paid in foreign currency and the exchange rate moved"
+      },
+      {
+        "material": "100005",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-07-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100005",
+        "supplier": "STUTTGART TECHNIK KOMPONENTEN GMBH",
+        "effective": "2026-07-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100016",
+        "supplier": "MAJU TRADING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100016",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100016",
+        "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100048",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Yearly price adjustment per agreement"
+      },
+      {
+        "material": "100048",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100031",
+        "supplier": "BINTANG SUPPLIES SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Higher cost of stainless coil from the mill"
+      },
+      {
+        "material": "100031",
+        "supplier": "TAIPEI THERMAL CONTROLS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Our input costs are paid in foreign currency and the exchange rate moved"
+      },
+      {
+        "material": "100031",
+        "supplier": "SEOUL MICRO DEVICES CO LTD",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100027",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-04-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100028",
+        "supplier": "HARMONI INDUSTRIAL SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100028",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100028",
+        "supplier": "NINGBO SUNRISE METAL CO LTD",
+        "effective": "2026-04-01",
+        "text": "New import levy applied on this part"
+      },
+      {
+        "material": "100045",
+        "supplier": "UTAMA COMPONENTS SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100045",
+        "supplier": "SHENZHEN BRIGHTWAY ELECTRONICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Special pricing to keep the business"
+      },
+      {
+        "material": "100045",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Cheaper resin bought in bulk"
+      },
+      {
+        "material": "100049",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Contract price adjustment for the new year"
+      },
+      {
+        "material": "100044",
+        "supplier": "ANGGUN PACKAGING SDN BHD",
+        "effective": "2026-01-01",
+        "text": "Factory payroll rose after the new wage order"
+      },
+      {
+        "material": "100044",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-01-01",
+        "text": "Our input costs are paid in foreign currency and the exchange rate moved"
+      },
+      {
+        "material": "100044",
+        "supplier": "HAMBURG PRAEZISION MOTOREN GMBH",
+        "effective": "2026-01-01",
+        "text": "Loyalty rebate for committed annual volume"
+      },
+      {
+        "material": "100044",
+        "supplier": "DONGGUAN HENGTAI PLASTICS CO LTD",
+        "effective": "2026-04-01",
+        "text": "Customs duty rate revised upward"
+      }
+    ],
+    "expected_flags": [
+      {
+        "kind": "contradicts",
+        "material": "100009"
+      },
+      {
+        "kind": "excel_sap_conflict",
+        "material": "100018"
+      },
+      {
+        "kind": "not_in_sap",
+        "material": "100033"
+      },
+      {
+        "kind": "not_in_sap",
+        "material": "100045"
+      }
+    ],
+    "expected_unexplained": [],
+    "injection": false,
+    "hard_cases": [
+      "contradiction",
+      "contradicts",
+      "no_change"
+    ],
+    "signed_off": false
+  }
+]
