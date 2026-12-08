@@ -1,16 +1,18 @@
 # Price change explainer
 
-Tells Randicor Epic's procurement team, for any product, which items changed in cost since last year, how much each
-contributes, and what each supplier said, with every reason quoted and traced to its file, sheet and row.
+A price-change explainer for a manufacturer's procurement team. For any product it compares the new costed bill of
+materials from SAP with last year's costing, finds the items whose cost changed and how much each adds to the
+product's cost, and explains every change with the supplier's own reason, quoted and traced to the file, sheet and
+row it came from. Blank, vague or contradicting reasons are flagged instead of being explained away.
 
 - Author: Mohamad Aniq Safwan
 
-## Which scenario fits you?
+## Which edition fits you?
 
-This is **Scenario 1**: the company does not change how it works. Suppliers keep emailing prices and the item
+This is the **standard edition**: the company keeps working as it does today. Suppliers keep emailing prices and the item
 manager keeps the Excel price lists, and this tool finds the reasons behind a price change.
 If your company is **ready to adopt a new supplier price submission system**, go to
-[Price change explainer extended](https://github.com/aniqsfwn/price-change-explainer-extended) (Scenario 2).
+[Price change explainer extended](https://github.com/aniqsfwn/price-change-explainer-extended) (the extended edition).
 
 ## Problem
 
@@ -267,7 +269,7 @@ upstream:
 | Weeks 1–2 | Agree the new template and pick-list with the item manager; send it to suppliers with the next price round | About 2 days of the item manager's time; no IT cost | Item manager, suppliers |
 | Month 1 | Procurement runs the tool weekly; the item manager reviews the "Check before you repeat this answer" list | 1 hour a week; AI cost under USD 1 a month | Procurement, item manager |
 | Month 2–3 | Regression set of graded remarks, Malay word lists, on-disk cache, folder picker | About 2 weeks of developer time | Developer |
-| Later | If suppliers will submit prices themselves, move to Scenario 2 (supplier page, approval, SAP export) | See the Scenario 2 repository | Suppliers, item manager, IT |
+| Later | If suppliers will submit prices themselves, move to the extended edition (supplier page, approval, SAP export) | See the extended edition repository | Suppliers, item manager, IT |
 
 **Risks:** suppliers keep writing vague reasons unless someone sends the row back; an extra column is ignored without
 a named owner (the item manager); and the tool's answer is only as current as the last SAP download, so the download
